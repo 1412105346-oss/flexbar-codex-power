@@ -17,4 +17,6 @@ jobs:
           cd local.codex.power.plugin
           zip -qr ../local.codex.power.flexplugin manifest.json backend resources ui
           cd ..
-          gh release create v2.0.2 local.codex.power.flexplugin --target "$GITHUB_SHA" --title "v2.0.2" --notes "macOS · 在 FlexDesigner 按键库中导入下方 .flexplugin 文件。安装教程和效果图见仓库首页。"
+          node --check local.codex.power.plugin/backend/plugin.cjs
+          echo "2a65b3354ebea5a5a394c77c75100047375124d8a48b6b121b152185b353e584  local.codex.power.plugin/backend/plugin.cjs" | sha256sum -c -
+          gh release upload v2.0.2 local.codex.power.flexplugin --clobber
