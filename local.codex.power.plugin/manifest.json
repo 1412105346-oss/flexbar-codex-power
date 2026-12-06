@@ -1,0 +1,55 @@
+{
+  "name": "Codex Power · 模型与推理强度",
+  "uuid": "local.codex.power",
+  "version": "2.0.2",
+  "author": "dachudahu",
+  "description": "抬眼查看最近活跃的 Codex 桌面聊天使用的模型和推理档位。蓝色滑杆只显示状态。\n\n适用于 Mac 和 Flexbar。打开 FlexDesigner，在 FlexGate 点击获取，或从仓库 Releases 下载 .flexplugin 并在按键库导入。搜索「蓝色滑杆」，拖到 Codex 页面，建议宽度 740。也可以配合 Codex Quota 导入整页。\n\n插件只读查询本机 Codex 状态库中的模型和推理档位，并读取模型缓存来定位刻度。它选择最近活跃、未归档的桌面主聊天。切换窗口或修改档位后，发送一条消息，等桌面端写入记录再看。多聊天并行时可能与前台窗口不同。空白时检查桌面端是否已有聊天记录。\n\n保存配置并上传到设备，使用时保持 FlexDesigner 运行。更多图示和排查方法见仓库说明。",
+  "entry": "backend/plugin.cjs",
+  "sdk": {
+    "version": "1.0.9"
+  },
+  "software": {
+    "minimumVersion": "2.0.1"
+  },
+  "os": [
+    {
+      "platform": "mac",
+      "minimumVersion": "12.0"
+    }
+  ],
+  "device": [
+    {
+      "name": "flexbar",
+      "version": "1.0.0"
+    }
+  ],
+  "keyLibrary": {
+    "title": "Codex Power",
+    "style": {
+      "icon": "mdi mdi-tune-variant"
+    },
+    "children": [
+      {
+        "title": "蓝色滑杆 · Codex 状态",
+        "tip": "放在发送键右边，直接显示最近活跃聊天的模型和推理档位。仅显示，无法调节。",
+        "cid": "local.codex.power.status",
+        "config": {
+          "keyType": "default",
+          "clickable": false,
+          "platform": [
+            "mac"
+          ]
+        },
+        "style": {
+          "icon": "mdi mdi-chart-timeline-variant",
+          "width": 740,
+          "bgColor": "#2A2C2E",
+          "fgColor": "#3885FF"
+        },
+        "data": {}
+      }
+    ]
+  },
+  "local": {},
+  "repo": "https://github.com/1412105346-oss/flexbar-codex-power.git"
+}
