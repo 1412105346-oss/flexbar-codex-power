@@ -24,12 +24,15 @@
 
 保存配置并上传到 Flexbar，保持 FlexDesigner 运行。编辑器预览可能只显示静态图标。
 
-## 组合为 Codex 面板
+## GPT 控制面板 · 七键完整版
 
-![搭配 Codex Quota 的普通档布局示例，数值仅供演示](device.png)
+[下载 Mac 完整包](https://github.com/1412105346-oss/flexbar-codex-power/raw/main/GPT-Panel-Mac.zip) · [安装和七键教程](GPT-Panel.txt) · [FlexGate 页面](https://flexgate.enilinx.com/home/page/detail/4c00b79eacf64d02b69d0361f56cf3d5)
 
-先装 [Codex Power](https://github.com/1412105346-oss/flexbar-codex-power/releases/latest) 和 [Codex Quota](https://github.com/1412105346-oss/flexbar-codex-quota/releases/latest)。在 FlexDesigner 中进入目标位置，用「文件 → 导入页面」选择 Codex.flexpage，检查打开应用、语音和发送键是否符合自己的快捷键，再保存并上传。按住说话需要本机语音输入支持，发送前请检查输入焦点。只想看状态也可以单独拖入按键。
+![GPT 七键面板，数值为示例](device.png)
 
-适用于 macOS 12 及以上和 FlexDesigner 2.0.1 及以上。社区作品。
+解压后先在 FlexDesigner 中安装四个 .flexplugin，再通过「文件 → 导入页面」导入 GPT-Panel.flexpage，保存并上传。整套功能需要 macOS 14.2 或更新版本与支持语音的 Codex 桌面界面。原有五键用户请先另存布局。
 
-[在 FlexGate 下载配套 Codex 页面](https://flexgate.enilinx.com/home/page/detail/4c00b79eacf64d02b69d0361f56cf3d5)
+- [额度](https://github.com/1412105346-oss/flexbar-codex-quota)与本仓库的模型档位按键用于查看本机状态。
+- [GPT 工作状态](https://github.com/1412105346-oss/flexbar-codex-activity)可查看步骤，多任务轻点切换。
+- 灰色麦克风按下、松开各发一次 ⌘⇧D，蓝色上箭头发送一次 Enter。请先核对桌面快捷键及输入焦点。
+- [GPT 语音助手](https://github.com/1412105346-oss/flexbar-codex-voice)在当前对话开启语音，再点云球挂断。
