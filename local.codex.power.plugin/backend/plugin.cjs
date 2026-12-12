@@ -23473,11 +23473,11 @@ var require_stardust = __commonJS({
       for (let i = 0; i < Math.ceil(span / 10); i++) {
         const n = i + 1, speed = 16 + n * 37 % 57, radius2 = 0.8 + n * 13 % 11 * 0.13;
         const travel = span + 54, offset = (n * 0.618034 * travel + time * speed) % travel;
-        const cx = left - 4 + offset, baseline = 16 + n * 7.37 % 27;
+        const cx = right + 4 - offset, baseline = 16 + n * 7.37 % 27;
         const opacity = (i % 5 < 3 ? 1 : persistent) * alpha * (0.44 + 0.4 * (0.5 + 0.5 * Math.cos(time * 2.2 + n)));
         const length = speed * (0.36 + persistent * 0.1);
-        for (let x = Math.max(left, Math.floor(cx - length)); x <= Math.min(right, cx + 3); x++) {
-          const dx = cx - x, trail = clamp(dx / length);
+        for (let x = Math.max(left, Math.floor(cx - 3)); x <= Math.min(right, cx + length); x++) {
+          const dx = x - cx, trail = clamp(dx / length);
           const cy = baseline + 2.8 * Math.sin(1.45 * (time - Math.max(0, dx) / speed) + n);
           for (let y = Math.floor(cy) - 3; y <= cy + 4; y++) {
             const dy = y - cy, head = clamp(radius2 + 0.5 - Math.hypot(dx, dy));
@@ -23499,12 +23499,12 @@ var require_stardust = __commonJS({
       for (let n = 1; n <= dots; n++) {
         const speed = 18 + n * 23 % 32;
         const phase = (time * speed + n * 0.618034 * span) % span;
-        const cx = left + 1 + phase, cy = 30 + Math.sin(1.35 * time + n * 2.26) * (8 + n % 6);
+        const cx = left + span - 1 - phase, cy = 30 + Math.sin(1.35 * time + n * 2.26) * (8 + n % 6);
         const r = 1.1 + 0.37 * (n % 4);
         const intensity = amount * (0.53 + 0.37 * (1 + Math.cos(time * 1.8 + n)) * 0.5);
-        for (let x = Math.max(left, Math.floor(cx) - 12); x <= Math.min(thumb - 14, cx + 6); x++) {
+        for (let x = Math.max(left, Math.floor(cx) - 6); x <= Math.min(thumb - 14, cx + 12); x++) {
           for (let y = Math.floor(cy) - 6; y <= cy + 6; y++) {
-            const dx = cx - x, dy = y - cy, d = dx * dx + dy * dy;
+            const dx = x - cx, dy = y - cy, d = dx * dx + dy * dy;
             const edge = clamp(19.5 - Math.hypot(Math.max(start - x, 0), y - 29.5));
             const light = 0.23 * Math.exp(-d / 18);
             const wake = dx > 0 ? 0.26 * Math.exp(-dx / 5 - dy * dy / 3) : 0;
@@ -23521,7 +23521,6 @@ var require_stardust = __commonJS({
       const gap = (end - start) / Math.max(1, v.count - 1);
       const extra = v.hasEnd && gap >= 48;
       const stop2 = extra ? end - gap : end;
-      const separate = extra ? v.ultra : 0;
       if (bright > 1e-3) {
         const edge = extra ? Math.round(stop2 + (end - stop2) * v.persistent / bright) : end;
         stars(im, start - 19, edge + 19, v.persistent / bright, time, bright);
@@ -23529,11 +23528,6 @@ var require_stardust = __commonJS({
       for (let i = 0; i < v.count; i++) {
         const at = Math.round(start + i * gap);
         if (at > thumb) disc(im, at, 3, [134, 134, 134], 1 - bright);
-      }
-      if (separate > 0) {
-        const opacity = separate * clamp((end - thumb - 23) / 20);
-        disc(im, end, 22, white, opacity);
-        infinity(im, end, 11, [113, 113, 115], opacity);
       }
       disc(im, thumb, 23, white.map((c, i) => c + ([0, 133, 255][i] - c) * v.ultra));
       disc(im, thumb, 20, white);

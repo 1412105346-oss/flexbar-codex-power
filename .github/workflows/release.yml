@@ -18,6 +18,6 @@ jobs:
           zip -qr ../local.codex.power.flexplugin manifest.json backend resources ui
           cd ..
           node --check local.codex.power.plugin/backend/plugin.cjs
-          echo "89d91d3c6214a2fecf4c1e6a556d07a76a461cda2d1529343b82b390f4a8be6f  local.codex.power.plugin/backend/plugin.cjs" | sha256sum -c -
+          echo "6f849f2c62587ad9e3f55bf360c2a6b5772d9731051cf844ee85a9120e584b7a  local.codex.power.plugin/backend/plugin.cjs" | sha256sum -c -
           unzip -tq local.codex.power.flexplugin
-          gh release create v2.2.2 local.codex.power.flexplugin --target "$GITHUB_SHA" --title "v2.2.2 · 全档粒子与单行滑杆" --notes "普通档蓝色填充段新增动态粒子。固定模型、档位与滑轨位置，极高、Max、Ultra、持续之间使用连续过渡。保留原按键和宽度。macOS 用户下载下方 .flexplugin 文件，在 FlexDesigner 中更新。"
+          gh release create v2.2.4 local.codex.power.flexplugin --target "$GITHUB_SHA" --title "v2.2.4 · 粒子方向与 Ultra 滑块" --notes "各档位粒子从右向左移动，拖尾朝右。Ultra 移除独立的 ∞ 圆标，只有持续模式在滑块内显示 ∞。保留原按键和宽度。macOS 用户下载下方 .flexplugin 文件，在 FlexDesigner 中更新。"
