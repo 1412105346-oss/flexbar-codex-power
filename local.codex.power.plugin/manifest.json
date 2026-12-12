@@ -1,9 +1,9 @@
 {
   "name": "Codex Power · 模型与推理强度",
   "uuid": "local.codex.power",
-  "version": "2.0.2",
+  "version": "2.2.0",
   "author": "dachudahu",
-  "description": "抬眼查看最近活跃的 Codex 桌面聊天使用的模型和推理档位。蓝色滑杆只显示状态。\n\n适用于 Mac 和 Flexbar。打开 FlexDesigner，在 FlexGate 点击获取，或从仓库 Releases 下载 .flexplugin 并在按键库导入。搜索「蓝色滑杆」，拖到 Codex 页面，建议宽度 740。也可以配合 Codex Quota 导入整页。\n\n插件只读查询本机 Codex 状态库中的模型和推理档位，并读取模型缓存来定位刻度。它选择最近活跃、未归档的桌面主聊天。切换窗口或修改档位后，发送一条消息，等桌面端写入记录再看。多聊天并行时可能与前台窗口不同。空白时检查桌面端是否已有聊天记录。\n\n保存配置并上传到设备，使用时保持 FlexDesigner 运行。更多图示和排查方法见仓库说明。",
+  "description": "在 Flexbar 上查看 Codex 模型、推理档位和快速模式。Ultra 亮紫字配蓝紫星轨，持续模式显示浅紫字、深紫拖尾和 ∞。\n\n在 Mac 上打开 FlexDesigner，从 FlexGate 获取插件，搜索「推理强度滑杆」并拖入目标页面。建议宽度 660 至 740。原有按键可直接沿用。\n\n在 Codex 桌面端切换档位，等本机记录更新后查看。显示最近活跃的主聊天，可能与前台窗口不同。闪电表示快速模式。组件只读，无法通过滑杆或 ∞ 更改模型或额度。\n\n本机读取 Codex 状态库、模型缓存和聊天记录中的设置事件。无需 API 密钥。保存并上传布局后保持 FlexDesigner 运行。编辑器可能只显示图标，动画在小屏运行。",
   "entry": "backend/plugin.cjs",
   "sdk": {
     "version": "1.0.9"
@@ -30,8 +30,8 @@
     },
     "children": [
       {
-        "title": "蓝色滑杆 · Codex 状态",
-        "tip": "放在发送键右边，直接显示最近活跃聊天的模型和推理档位。仅显示，无法调节。",
+        "title": "推理强度滑杆 · Codex 状态",
+        "tip": "显示模型和推理强度，快速模式显示闪电。Ultra、持续支持动态星点拖尾。",
         "cid": "local.codex.power.status",
         "config": {
           "keyType": "default",

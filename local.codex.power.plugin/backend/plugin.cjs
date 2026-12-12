@@ -42,9 +42,9 @@ var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__ge
 ));
 var __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);
 
-// node_modules/logform/format.js
+// ../voicefinish.yj7PZtOF/src/node_modules/logform/format.js
 var require_format = __commonJS({
-  "node_modules/logform/format.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/logform/format.js"(exports2, module2) {
     "use strict";
     var InvalidFormatError = class _InvalidFormatError extends Error {
       constructor(formatFn) {
@@ -71,9 +71,9 @@ Found: ${formatFn.toString().split("\n")[0]}
   }
 });
 
-// node_modules/logform/node_modules/@colors/colors/lib/styles.js
+// ../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/styles.js
 var require_styles = __commonJS({
-  "node_modules/logform/node_modules/@colors/colors/lib/styles.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/styles.js"(exports2, module2) {
     var styles = {};
     module2["exports"] = styles;
     var codes = {
@@ -138,9 +138,9 @@ var require_styles = __commonJS({
   }
 });
 
-// node_modules/logform/node_modules/@colors/colors/lib/system/has-flag.js
+// ../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/system/has-flag.js
 var require_has_flag = __commonJS({
-  "node_modules/logform/node_modules/@colors/colors/lib/system/has-flag.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/system/has-flag.js"(exports2, module2) {
     "use strict";
     module2.exports = function(flag, argv) {
       argv = argv || process.argv || [];
@@ -152,9 +152,9 @@ var require_has_flag = __commonJS({
   }
 });
 
-// node_modules/logform/node_modules/@colors/colors/lib/system/supports-colors.js
+// ../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/system/supports-colors.js
 var require_supports_colors = __commonJS({
-  "node_modules/logform/node_modules/@colors/colors/lib/system/supports-colors.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/system/supports-colors.js"(exports2, module2) {
     "use strict";
     var os = require("os");
     var hasFlag = require_has_flag();
@@ -248,9 +248,9 @@ var require_supports_colors = __commonJS({
   }
 });
 
-// node_modules/logform/node_modules/@colors/colors/lib/custom/trap.js
+// ../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/custom/trap.js
 var require_trap = __commonJS({
-  "node_modules/logform/node_modules/@colors/colors/lib/custom/trap.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/custom/trap.js"(exports2, module2) {
     module2["exports"] = function runTheTrap(text, options) {
       var result = "";
       text = text || "Run the trap, drop the bass";
@@ -317,9 +317,9 @@ var require_trap = __commonJS({
   }
 });
 
-// node_modules/logform/node_modules/@colors/colors/lib/custom/zalgo.js
+// ../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/custom/zalgo.js
 var require_zalgo = __commonJS({
-  "node_modules/logform/node_modules/@colors/colors/lib/custom/zalgo.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/custom/zalgo.js"(exports2, module2) {
     module2["exports"] = function zalgo(text, options) {
       text = text || "   he is here   ";
       var soul = {
@@ -504,9 +504,9 @@ var require_zalgo = __commonJS({
   }
 });
 
-// node_modules/logform/node_modules/@colors/colors/lib/maps/america.js
+// ../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/maps/america.js
 var require_america = __commonJS({
-  "node_modules/logform/node_modules/@colors/colors/lib/maps/america.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/maps/america.js"(exports2, module2) {
     module2["exports"] = function(colors) {
       return function(letter, i, exploded) {
         if (letter === " ") return letter;
@@ -523,9 +523,9 @@ var require_america = __commonJS({
   }
 });
 
-// node_modules/logform/node_modules/@colors/colors/lib/maps/zebra.js
+// ../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/maps/zebra.js
 var require_zebra = __commonJS({
-  "node_modules/logform/node_modules/@colors/colors/lib/maps/zebra.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/maps/zebra.js"(exports2, module2) {
     module2["exports"] = function(colors) {
       return function(letter, i, exploded) {
         return i % 2 === 0 ? letter : colors.inverse(letter);
@@ -534,9 +534,9 @@ var require_zebra = __commonJS({
   }
 });
 
-// node_modules/logform/node_modules/@colors/colors/lib/maps/rainbow.js
+// ../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/maps/rainbow.js
 var require_rainbow = __commonJS({
-  "node_modules/logform/node_modules/@colors/colors/lib/maps/rainbow.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/maps/rainbow.js"(exports2, module2) {
     module2["exports"] = function(colors) {
       var rainbowColors = ["red", "yellow", "green", "blue", "magenta"];
       return function(letter, i, exploded) {
@@ -550,9 +550,9 @@ var require_rainbow = __commonJS({
   }
 });
 
-// node_modules/logform/node_modules/@colors/colors/lib/maps/random.js
+// ../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/maps/random.js
 var require_random = __commonJS({
-  "node_modules/logform/node_modules/@colors/colors/lib/maps/random.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/maps/random.js"(exports2, module2) {
     module2["exports"] = function(colors) {
       var available = [
         "underline",
@@ -580,9 +580,9 @@ var require_random = __commonJS({
   }
 });
 
-// node_modules/logform/node_modules/@colors/colors/lib/colors.js
+// ../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/colors.js
 var require_colors = __commonJS({
-  "node_modules/logform/node_modules/@colors/colors/lib/colors.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/colors.js"(exports2, module2) {
     var colors = {};
     module2["exports"] = colors;
     colors.themes = {};
@@ -724,17 +724,17 @@ var require_colors = __commonJS({
   }
 });
 
-// node_modules/logform/node_modules/@colors/colors/safe.js
+// ../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/safe.js
 var require_safe = __commonJS({
-  "node_modules/logform/node_modules/@colors/colors/safe.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/safe.js"(exports2, module2) {
     var colors = require_colors();
     module2["exports"] = colors;
   }
 });
 
-// node_modules/triple-beam/config/cli.js
+// ../voicefinish.yj7PZtOF/src/node_modules/triple-beam/config/cli.js
 var require_cli = __commonJS({
-  "node_modules/triple-beam/config/cli.js"(exports2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/triple-beam/config/cli.js"(exports2) {
     "use strict";
     exports2.levels = {
       error: 0,
@@ -763,9 +763,9 @@ var require_cli = __commonJS({
   }
 });
 
-// node_modules/triple-beam/config/npm.js
+// ../voicefinish.yj7PZtOF/src/node_modules/triple-beam/config/npm.js
 var require_npm = __commonJS({
-  "node_modules/triple-beam/config/npm.js"(exports2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/triple-beam/config/npm.js"(exports2) {
     "use strict";
     exports2.levels = {
       error: 0,
@@ -788,9 +788,9 @@ var require_npm = __commonJS({
   }
 });
 
-// node_modules/triple-beam/config/syslog.js
+// ../voicefinish.yj7PZtOF/src/node_modules/triple-beam/config/syslog.js
 var require_syslog = __commonJS({
-  "node_modules/triple-beam/config/syslog.js"(exports2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/triple-beam/config/syslog.js"(exports2) {
     "use strict";
     exports2.levels = {
       emerg: 0,
@@ -815,9 +815,9 @@ var require_syslog = __commonJS({
   }
 });
 
-// node_modules/triple-beam/config/index.js
+// ../voicefinish.yj7PZtOF/src/node_modules/triple-beam/config/index.js
 var require_config = __commonJS({
-  "node_modules/triple-beam/config/index.js"(exports2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/triple-beam/config/index.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "cli", {
       value: require_cli()
@@ -831,9 +831,9 @@ var require_config = __commonJS({
   }
 });
 
-// node_modules/triple-beam/index.js
+// ../voicefinish.yj7PZtOF/src/node_modules/triple-beam/index.js
 var require_triple_beam = __commonJS({
-  "node_modules/triple-beam/index.js"(exports2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/triple-beam/index.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "LEVEL", {
       value: /* @__PURE__ */ Symbol.for("level")
@@ -850,9 +850,9 @@ var require_triple_beam = __commonJS({
   }
 });
 
-// node_modules/logform/colorize.js
+// ../voicefinish.yj7PZtOF/src/node_modules/logform/colorize.js
 var require_colorize = __commonJS({
-  "node_modules/logform/colorize.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/logform/colorize.js"(exports2, module2) {
     "use strict";
     var colors = require_safe();
     var { LEVEL, MESSAGE } = require_triple_beam();
@@ -927,9 +927,9 @@ var require_colorize = __commonJS({
   }
 });
 
-// node_modules/logform/levels.js
+// ../voicefinish.yj7PZtOF/src/node_modules/logform/levels.js
 var require_levels = __commonJS({
-  "node_modules/logform/levels.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/logform/levels.js"(exports2, module2) {
     "use strict";
     var { Colorizer } = require_colorize();
     module2.exports = (config) => {
@@ -939,9 +939,9 @@ var require_levels = __commonJS({
   }
 });
 
-// node_modules/logform/align.js
+// ../voicefinish.yj7PZtOF/src/node_modules/logform/align.js
 var require_align = __commonJS({
-  "node_modules/logform/align.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/logform/align.js"(exports2, module2) {
     "use strict";
     var format = require_format();
     module2.exports = format((info) => {
@@ -951,9 +951,9 @@ var require_align = __commonJS({
   }
 });
 
-// node_modules/logform/errors.js
+// ../voicefinish.yj7PZtOF/src/node_modules/logform/errors.js
 var require_errors = __commonJS({
-  "node_modules/logform/errors.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/logform/errors.js"(exports2, module2) {
     "use strict";
     var format = require_format();
     var { LEVEL, MESSAGE } = require_triple_beam();
@@ -981,9 +981,9 @@ var require_errors = __commonJS({
   }
 });
 
-// node_modules/logform/pad-levels.js
+// ../voicefinish.yj7PZtOF/src/node_modules/logform/pad-levels.js
 var require_pad_levels = __commonJS({
-  "node_modules/logform/pad-levels.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/logform/pad-levels.js"(exports2, module2) {
     "use strict";
     var { configs, LEVEL, MESSAGE } = require_triple_beam();
     var Padder = class _Padder {
@@ -1052,9 +1052,9 @@ var require_pad_levels = __commonJS({
   }
 });
 
-// node_modules/logform/cli.js
+// ../voicefinish.yj7PZtOF/src/node_modules/logform/cli.js
 var require_cli2 = __commonJS({
-  "node_modules/logform/cli.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/logform/cli.js"(exports2, module2) {
     "use strict";
     var { Colorizer } = require_colorize();
     var { Padder } = require_pad_levels();
@@ -1089,9 +1089,9 @@ var require_cli2 = __commonJS({
   }
 });
 
-// node_modules/logform/combine.js
+// ../voicefinish.yj7PZtOF/src/node_modules/logform/combine.js
 var require_combine = __commonJS({
-  "node_modules/logform/combine.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/logform/combine.js"(exports2, module2) {
     "use strict";
     var format = require_format();
     function cascade(formats) {
@@ -1129,9 +1129,9 @@ var require_combine = __commonJS({
   }
 });
 
-// node_modules/safe-stable-stringify/index.js
+// ../voicefinish.yj7PZtOF/src/node_modules/safe-stable-stringify/index.js
 var require_safe_stable_stringify = __commonJS({
-  "node_modules/safe-stable-stringify/index.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/safe-stable-stringify/index.js"(exports2, module2) {
     "use strict";
     var { hasOwnProperty } = Object.prototype;
     var stringify = configure();
@@ -1725,9 +1725,9 @@ ${originalIndentation}`;
   }
 });
 
-// node_modules/logform/json.js
+// ../voicefinish.yj7PZtOF/src/node_modules/logform/json.js
 var require_json = __commonJS({
-  "node_modules/logform/json.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/logform/json.js"(exports2, module2) {
     "use strict";
     var format = require_format();
     var { MESSAGE } = require_triple_beam();
@@ -1745,9 +1745,9 @@ var require_json = __commonJS({
   }
 });
 
-// node_modules/logform/label.js
+// ../voicefinish.yj7PZtOF/src/node_modules/logform/label.js
 var require_label = __commonJS({
-  "node_modules/logform/label.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/logform/label.js"(exports2, module2) {
     "use strict";
     var format = require_format();
     module2.exports = format((info, opts) => {
@@ -1761,9 +1761,9 @@ var require_label = __commonJS({
   }
 });
 
-// node_modules/logform/logstash.js
+// ../voicefinish.yj7PZtOF/src/node_modules/logform/logstash.js
 var require_logstash = __commonJS({
-  "node_modules/logform/logstash.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/logform/logstash.js"(exports2, module2) {
     "use strict";
     var format = require_format();
     var { MESSAGE } = require_triple_beam();
@@ -1785,9 +1785,9 @@ var require_logstash = __commonJS({
   }
 });
 
-// node_modules/logform/metadata.js
+// ../voicefinish.yj7PZtOF/src/node_modules/logform/metadata.js
 var require_metadata = __commonJS({
-  "node_modules/logform/metadata.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/logform/metadata.js"(exports2, module2) {
     "use strict";
     var format = require_format();
     function fillExcept(info, fillExceptKeys, metadataKey) {
@@ -1838,9 +1838,9 @@ var require_metadata = __commonJS({
   }
 });
 
-// node_modules/ms/index.js
+// ../voicefinish.yj7PZtOF/src/node_modules/ms/index.js
 var require_ms = __commonJS({
-  "node_modules/ms/index.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/ms/index.js"(exports2, module2) {
     var s = 1e3;
     var m = s * 60;
     var h = m * 60;
@@ -1954,9 +1954,9 @@ var require_ms = __commonJS({
   }
 });
 
-// node_modules/logform/ms.js
+// ../voicefinish.yj7PZtOF/src/node_modules/logform/ms.js
 var require_ms2 = __commonJS({
-  "node_modules/logform/ms.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/logform/ms.js"(exports2, module2) {
     "use strict";
     var format = require_format();
     var ms = require_ms();
@@ -1970,9 +1970,9 @@ var require_ms2 = __commonJS({
   }
 });
 
-// node_modules/logform/pretty-print.js
+// ../voicefinish.yj7PZtOF/src/node_modules/logform/pretty-print.js
 var require_pretty_print = __commonJS({
-  "node_modules/logform/pretty-print.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/logform/pretty-print.js"(exports2, module2) {
     "use strict";
     var inspect = require("util").inspect;
     var format = require_format();
@@ -1988,9 +1988,9 @@ var require_pretty_print = __commonJS({
   }
 });
 
-// node_modules/logform/printf.js
+// ../voicefinish.yj7PZtOF/src/node_modules/logform/printf.js
 var require_printf = __commonJS({
-  "node_modules/logform/printf.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/logform/printf.js"(exports2, module2) {
     "use strict";
     var { MESSAGE } = require_triple_beam();
     var Printf = class {
@@ -2007,9 +2007,9 @@ var require_printf = __commonJS({
   }
 });
 
-// node_modules/logform/simple.js
+// ../voicefinish.yj7PZtOF/src/node_modules/logform/simple.js
 var require_simple = __commonJS({
-  "node_modules/logform/simple.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/logform/simple.js"(exports2, module2) {
     "use strict";
     var format = require_format();
     var { MESSAGE } = require_triple_beam();
@@ -2031,9 +2031,9 @@ var require_simple = __commonJS({
   }
 });
 
-// node_modules/logform/splat.js
+// ../voicefinish.yj7PZtOF/src/node_modules/logform/splat.js
 var require_splat = __commonJS({
-  "node_modules/logform/splat.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/logform/splat.js"(exports2, module2) {
     "use strict";
     var util = require("util");
     var { SPLAT } = require_triple_beam();
@@ -2105,9 +2105,9 @@ var require_splat = __commonJS({
   }
 });
 
-// node_modules/fecha/lib/fecha.umd.js
+// ../voicefinish.yj7PZtOF/src/node_modules/fecha/lib/fecha.umd.js
 var require_fecha_umd = __commonJS({
-  "node_modules/fecha/lib/fecha.umd.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/fecha/lib/fecha.umd.js"(exports2, module2) {
     (function(global2, factory) {
       typeof exports2 === "object" && typeof module2 !== "undefined" ? factory(exports2) : typeof define === "function" && define.amd ? define(["exports"], factory) : factory(global2.fecha = {});
     })(exports2, (function(exports3) {
@@ -2519,9 +2519,9 @@ var require_fecha_umd = __commonJS({
   }
 });
 
-// node_modules/logform/timestamp.js
+// ../voicefinish.yj7PZtOF/src/node_modules/logform/timestamp.js
 var require_timestamp = __commonJS({
-  "node_modules/logform/timestamp.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/logform/timestamp.js"(exports2, module2) {
     "use strict";
     var fecha = require_fecha_umd();
     var format = require_format();
@@ -2540,9 +2540,9 @@ var require_timestamp = __commonJS({
   }
 });
 
-// node_modules/logform/uncolorize.js
+// ../voicefinish.yj7PZtOF/src/node_modules/logform/uncolorize.js
 var require_uncolorize = __commonJS({
-  "node_modules/logform/uncolorize.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/logform/uncolorize.js"(exports2, module2) {
     "use strict";
     var colors = require_safe();
     var format = require_format();
@@ -2562,9 +2562,9 @@ var require_uncolorize = __commonJS({
   }
 });
 
-// node_modules/logform/index.js
+// ../voicefinish.yj7PZtOF/src/node_modules/logform/index.js
 var require_logform = __commonJS({
-  "node_modules/logform/index.js"(exports2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/logform/index.js"(exports2) {
     "use strict";
     var format = exports2.format = require_format();
     exports2.levels = require_levels();
@@ -2630,9 +2630,9 @@ var require_logform = __commonJS({
   }
 });
 
-// node_modules/winston/lib/winston/common.js
+// ../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/common.js
 var require_common = __commonJS({
-  "node_modules/winston/lib/winston/common.js"(exports2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/common.js"(exports2) {
     "use strict";
     var { format } = require("util");
     exports2.warn = {
@@ -2667,9 +2667,9 @@ var require_common = __commonJS({
   }
 });
 
-// node_modules/winston/package.json
+// ../voicefinish.yj7PZtOF/src/node_modules/winston/package.json
 var require_package = __commonJS({
-  "node_modules/winston/package.json"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/winston/package.json"(exports2, module2) {
     module2.exports = {
       name: "winston",
       description: "A logger for just about everything.",
@@ -2747,23 +2747,23 @@ var require_package = __commonJS({
   }
 });
 
-// node_modules/util-deprecate/node.js
+// ../voicefinish.yj7PZtOF/src/node_modules/util-deprecate/node.js
 var require_node = __commonJS({
-  "node_modules/util-deprecate/node.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/util-deprecate/node.js"(exports2, module2) {
     module2.exports = require("util").deprecate;
   }
 });
 
-// node_modules/readable-stream/lib/internal/streams/stream.js
+// ../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/internal/streams/stream.js
 var require_stream = __commonJS({
-  "node_modules/readable-stream/lib/internal/streams/stream.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/internal/streams/stream.js"(exports2, module2) {
     module2.exports = require("stream");
   }
 });
 
-// node_modules/readable-stream/lib/internal/streams/destroy.js
+// ../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/internal/streams/destroy.js
 var require_destroy = __commonJS({
-  "node_modules/readable-stream/lib/internal/streams/destroy.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/internal/streams/destroy.js"(exports2, module2) {
     "use strict";
     function destroy(err, cb) {
       var _this = this;
@@ -2850,9 +2850,9 @@ var require_destroy = __commonJS({
   }
 });
 
-// node_modules/readable-stream/errors.js
+// ../voicefinish.yj7PZtOF/src/node_modules/readable-stream/errors.js
 var require_errors2 = __commonJS({
-  "node_modules/readable-stream/errors.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/readable-stream/errors.js"(exports2, module2) {
     "use strict";
     var codes = {};
     function createErrorType(code, message, Base) {
@@ -2950,9 +2950,9 @@ var require_errors2 = __commonJS({
   }
 });
 
-// node_modules/readable-stream/lib/internal/streams/state.js
+// ../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/internal/streams/state.js
 var require_state = __commonJS({
-  "node_modules/readable-stream/lib/internal/streams/state.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/internal/streams/state.js"(exports2, module2) {
     "use strict";
     var ERR_INVALID_OPT_VALUE = require_errors2().codes.ERR_INVALID_OPT_VALUE;
     function highWaterMarkFrom(options, isDuplex, duplexKey) {
@@ -2975,9 +2975,9 @@ var require_state = __commonJS({
   }
 });
 
-// node_modules/inherits/inherits_browser.js
+// ../voicefinish.yj7PZtOF/src/node_modules/inherits/inherits_browser.js
 var require_inherits_browser = __commonJS({
-  "node_modules/inherits/inherits_browser.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/inherits/inherits_browser.js"(exports2, module2) {
     if (typeof Object.create === "function") {
       module2.exports = function inherits(ctor, superCtor) {
         if (superCtor) {
@@ -3007,9 +3007,9 @@ var require_inherits_browser = __commonJS({
   }
 });
 
-// node_modules/inherits/inherits.js
+// ../voicefinish.yj7PZtOF/src/node_modules/inherits/inherits.js
 var require_inherits = __commonJS({
-  "node_modules/inherits/inherits.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/inherits/inherits.js"(exports2, module2) {
     try {
       util = require("util");
       if (typeof util.inherits !== "function") throw "";
@@ -3021,9 +3021,9 @@ var require_inherits = __commonJS({
   }
 });
 
-// node_modules/readable-stream/lib/internal/streams/buffer_list.js
+// ../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/internal/streams/buffer_list.js
 var require_buffer_list = __commonJS({
-  "node_modules/readable-stream/lib/internal/streams/buffer_list.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/internal/streams/buffer_list.js"(exports2, module2) {
     "use strict";
     function ownKeys(object, enumerableOnly) {
       var keys2 = Object.keys(object);
@@ -3263,9 +3263,9 @@ var require_buffer_list = __commonJS({
   }
 });
 
-// node_modules/safe-buffer/index.js
+// ../voicefinish.yj7PZtOF/src/node_modules/safe-buffer/index.js
 var require_safe_buffer = __commonJS({
-  "node_modules/safe-buffer/index.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/safe-buffer/index.js"(exports2, module2) {
     var buffer = require("buffer");
     var Buffer2 = buffer.Buffer;
     function copyProps(src, dst) {
@@ -3321,9 +3321,9 @@ var require_safe_buffer = __commonJS({
   }
 });
 
-// node_modules/string_decoder/lib/string_decoder.js
+// ../voicefinish.yj7PZtOF/src/node_modules/string_decoder/lib/string_decoder.js
 var require_string_decoder = __commonJS({
-  "node_modules/string_decoder/lib/string_decoder.js"(exports2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/string_decoder/lib/string_decoder.js"(exports2) {
     "use strict";
     var Buffer2 = require_safe_buffer().Buffer;
     var isEncoding = Buffer2.isEncoding || function(encoding) {
@@ -3559,9 +3559,9 @@ var require_string_decoder = __commonJS({
   }
 });
 
-// node_modules/readable-stream/lib/internal/streams/end-of-stream.js
+// ../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/internal/streams/end-of-stream.js
 var require_end_of_stream = __commonJS({
-  "node_modules/readable-stream/lib/internal/streams/end-of-stream.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/internal/streams/end-of-stream.js"(exports2, module2) {
     "use strict";
     var ERR_STREAM_PREMATURE_CLOSE = require_errors2().codes.ERR_STREAM_PREMATURE_CLOSE;
     function once(callback) {
@@ -3648,9 +3648,9 @@ var require_end_of_stream = __commonJS({
   }
 });
 
-// node_modules/readable-stream/lib/internal/streams/async_iterator.js
+// ../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/internal/streams/async_iterator.js
 var require_async_iterator = __commonJS({
-  "node_modules/readable-stream/lib/internal/streams/async_iterator.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/internal/streams/async_iterator.js"(exports2, module2) {
     "use strict";
     var _Object$setPrototypeO;
     function _defineProperty(obj, key, value) {
@@ -3831,9 +3831,9 @@ var require_async_iterator = __commonJS({
   }
 });
 
-// node_modules/readable-stream/lib/internal/streams/from.js
+// ../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/internal/streams/from.js
 var require_from = __commonJS({
-  "node_modules/readable-stream/lib/internal/streams/from.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/internal/streams/from.js"(exports2, module2) {
     "use strict";
     function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) {
       try {
@@ -3952,9 +3952,9 @@ var require_from = __commonJS({
   }
 });
 
-// node_modules/readable-stream/lib/_stream_readable.js
+// ../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/_stream_readable.js
 var require_stream_readable = __commonJS({
-  "node_modules/readable-stream/lib/_stream_readable.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/_stream_readable.js"(exports2, module2) {
     "use strict";
     module2.exports = Readable;
     var Duplex;
@@ -4685,9 +4685,9 @@ var require_stream_readable = __commonJS({
   }
 });
 
-// node_modules/readable-stream/lib/_stream_duplex.js
+// ../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/_stream_duplex.js
 var require_stream_duplex = __commonJS({
-  "node_modules/readable-stream/lib/_stream_duplex.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/_stream_duplex.js"(exports2, module2) {
     "use strict";
     var objectKeys = Object.keys || function(obj) {
       var keys3 = [];
@@ -4778,9 +4778,9 @@ var require_stream_duplex = __commonJS({
   }
 });
 
-// node_modules/readable-stream/lib/_stream_writable.js
+// ../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/_stream_writable.js
 var require_stream_writable = __commonJS({
-  "node_modules/readable-stream/lib/_stream_writable.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/_stream_writable.js"(exports2, module2) {
     "use strict";
     module2.exports = Writable;
     function CorkedRequest(state) {
@@ -5249,9 +5249,9 @@ var require_stream_writable = __commonJS({
   }
 });
 
-// node_modules/winston-transport/modern.js
+// ../voicefinish.yj7PZtOF/src/node_modules/winston-transport/modern.js
 var require_modern = __commonJS({
-  "node_modules/winston-transport/modern.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/winston-transport/modern.js"(exports2, module2) {
     "use strict";
     var util = require("util");
     var Writable = require_stream_writable();
@@ -5361,9 +5361,9 @@ var require_modern = __commonJS({
   }
 });
 
-// node_modules/winston-transport/legacy.js
+// ../voicefinish.yj7PZtOF/src/node_modules/winston-transport/legacy.js
 var require_legacy = __commonJS({
-  "node_modules/winston-transport/legacy.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/winston-transport/legacy.js"(exports2, module2) {
     "use strict";
     var util = require("util");
     var { LEVEL } = require_triple_beam();
@@ -5427,18 +5427,18 @@ var require_legacy = __commonJS({
   }
 });
 
-// node_modules/winston-transport/index.js
+// ../voicefinish.yj7PZtOF/src/node_modules/winston-transport/index.js
 var require_winston_transport = __commonJS({
-  "node_modules/winston-transport/index.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/winston-transport/index.js"(exports2, module2) {
     "use strict";
     module2.exports = require_modern();
     module2.exports.LegacyTransportStream = require_legacy();
   }
 });
 
-// node_modules/winston/lib/winston/transports/console.js
+// ../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/transports/console.js
 var require_console = __commonJS({
-  "node_modules/winston/lib/winston/transports/console.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/transports/console.js"(exports2, module2) {
     "use strict";
     var os = require("os");
     var { LEVEL, MESSAGE } = require_triple_beam();
@@ -5525,9 +5525,9 @@ var require_console = __commonJS({
   }
 });
 
-// node_modules/async/internal/isArrayLike.js
+// ../voicefinish.yj7PZtOF/src/node_modules/async/internal/isArrayLike.js
 var require_isArrayLike = __commonJS({
-  "node_modules/async/internal/isArrayLike.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/async/internal/isArrayLike.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -5540,9 +5540,9 @@ var require_isArrayLike = __commonJS({
   }
 });
 
-// node_modules/async/internal/initialParams.js
+// ../voicefinish.yj7PZtOF/src/node_modules/async/internal/initialParams.js
 var require_initialParams = __commonJS({
-  "node_modules/async/internal/initialParams.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/async/internal/initialParams.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -5557,9 +5557,9 @@ var require_initialParams = __commonJS({
   }
 });
 
-// node_modules/async/internal/setImmediate.js
+// ../voicefinish.yj7PZtOF/src/node_modules/async/internal/setImmediate.js
 var require_setImmediate = __commonJS({
-  "node_modules/async/internal/setImmediate.js"(exports2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/async/internal/setImmediate.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -5589,9 +5589,9 @@ var require_setImmediate = __commonJS({
   }
 });
 
-// node_modules/async/asyncify.js
+// ../voicefinish.yj7PZtOF/src/node_modules/async/asyncify.js
 var require_asyncify = __commonJS({
-  "node_modules/async/asyncify.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/async/asyncify.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -5647,9 +5647,9 @@ var require_asyncify = __commonJS({
   }
 });
 
-// node_modules/async/internal/wrapAsync.js
+// ../voicefinish.yj7PZtOF/src/node_modules/async/internal/wrapAsync.js
 var require_wrapAsync = __commonJS({
-  "node_modules/async/internal/wrapAsync.js"(exports2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/async/internal/wrapAsync.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -5680,9 +5680,9 @@ var require_wrapAsync = __commonJS({
   }
 });
 
-// node_modules/async/internal/awaitify.js
+// ../voicefinish.yj7PZtOF/src/node_modules/async/internal/awaitify.js
 var require_awaitify = __commonJS({
-  "node_modules/async/internal/awaitify.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/async/internal/awaitify.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -5709,9 +5709,9 @@ var require_awaitify = __commonJS({
   }
 });
 
-// node_modules/async/internal/parallel.js
+// ../voicefinish.yj7PZtOF/src/node_modules/async/internal/parallel.js
 var require_parallel = __commonJS({
-  "node_modules/async/internal/parallel.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/async/internal/parallel.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -5741,9 +5741,9 @@ var require_parallel = __commonJS({
   }
 });
 
-// node_modules/async/internal/once.js
+// ../voicefinish.yj7PZtOF/src/node_modules/async/internal/once.js
 var require_once = __commonJS({
-  "node_modules/async/internal/once.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/async/internal/once.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -5763,9 +5763,9 @@ var require_once = __commonJS({
   }
 });
 
-// node_modules/async/internal/getIterator.js
+// ../voicefinish.yj7PZtOF/src/node_modules/async/internal/getIterator.js
 var require_getIterator = __commonJS({
-  "node_modules/async/internal/getIterator.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/async/internal/getIterator.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -5777,9 +5777,9 @@ var require_getIterator = __commonJS({
   }
 });
 
-// node_modules/async/internal/iterator.js
+// ../voicefinish.yj7PZtOF/src/node_modules/async/internal/iterator.js
 var require_iterator = __commonJS({
-  "node_modules/async/internal/iterator.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/async/internal/iterator.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -5831,9 +5831,9 @@ var require_iterator = __commonJS({
   }
 });
 
-// node_modules/async/internal/onlyOnce.js
+// ../voicefinish.yj7PZtOF/src/node_modules/async/internal/onlyOnce.js
 var require_onlyOnce = __commonJS({
-  "node_modules/async/internal/onlyOnce.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/async/internal/onlyOnce.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -5851,9 +5851,9 @@ var require_onlyOnce = __commonJS({
   }
 });
 
-// node_modules/async/internal/breakLoop.js
+// ../voicefinish.yj7PZtOF/src/node_modules/async/internal/breakLoop.js
 var require_breakLoop = __commonJS({
-  "node_modules/async/internal/breakLoop.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/async/internal/breakLoop.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -5864,9 +5864,9 @@ var require_breakLoop = __commonJS({
   }
 });
 
-// node_modules/async/internal/asyncEachOfLimit.js
+// ../voicefinish.yj7PZtOF/src/node_modules/async/internal/asyncEachOfLimit.js
 var require_asyncEachOfLimit = __commonJS({
-  "node_modules/async/internal/asyncEachOfLimit.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/async/internal/asyncEachOfLimit.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -5929,9 +5929,9 @@ var require_asyncEachOfLimit = __commonJS({
   }
 });
 
-// node_modules/async/internal/eachOfLimit.js
+// ../voicefinish.yj7PZtOF/src/node_modules/async/internal/eachOfLimit.js
 var require_eachOfLimit = __commonJS({
-  "node_modules/async/internal/eachOfLimit.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/async/internal/eachOfLimit.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -6009,9 +6009,9 @@ var require_eachOfLimit = __commonJS({
   }
 });
 
-// node_modules/async/eachOfLimit.js
+// ../voicefinish.yj7PZtOF/src/node_modules/async/eachOfLimit.js
 var require_eachOfLimit2 = __commonJS({
-  "node_modules/async/eachOfLimit.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/async/eachOfLimit.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -6033,9 +6033,9 @@ var require_eachOfLimit2 = __commonJS({
   }
 });
 
-// node_modules/async/eachOfSeries.js
+// ../voicefinish.yj7PZtOF/src/node_modules/async/eachOfSeries.js
 var require_eachOfSeries = __commonJS({
-  "node_modules/async/eachOfSeries.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/async/eachOfSeries.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -6055,9 +6055,9 @@ var require_eachOfSeries = __commonJS({
   }
 });
 
-// node_modules/async/series.js
+// ../voicefinish.yj7PZtOF/src/node_modules/async/series.js
 var require_series = __commonJS({
-  "node_modules/async/series.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/async/series.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -6077,9 +6077,9 @@ var require_series = __commonJS({
   }
 });
 
-// node_modules/readable-stream/lib/_stream_transform.js
+// ../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/_stream_transform.js
 var require_stream_transform = __commonJS({
-  "node_modules/readable-stream/lib/_stream_transform.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/_stream_transform.js"(exports2, module2) {
     "use strict";
     module2.exports = Transform;
     var _require$codes = require_errors2().codes;
@@ -6178,9 +6178,9 @@ var require_stream_transform = __commonJS({
   }
 });
 
-// node_modules/readable-stream/lib/_stream_passthrough.js
+// ../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/_stream_passthrough.js
 var require_stream_passthrough = __commonJS({
-  "node_modules/readable-stream/lib/_stream_passthrough.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/_stream_passthrough.js"(exports2, module2) {
     "use strict";
     module2.exports = PassThrough;
     var Transform = require_stream_transform();
@@ -6195,9 +6195,9 @@ var require_stream_passthrough = __commonJS({
   }
 });
 
-// node_modules/readable-stream/lib/internal/streams/pipeline.js
+// ../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/internal/streams/pipeline.js
 var require_pipeline = __commonJS({
-  "node_modules/readable-stream/lib/internal/streams/pipeline.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/internal/streams/pipeline.js"(exports2, module2) {
     "use strict";
     var eos;
     function once(callback) {
@@ -6280,9 +6280,9 @@ var require_pipeline = __commonJS({
   }
 });
 
-// node_modules/readable-stream/readable.js
+// ../voicefinish.yj7PZtOF/src/node_modules/readable-stream/readable.js
 var require_readable = __commonJS({
-  "node_modules/readable-stream/readable.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/readable-stream/readable.js"(exports2, module2) {
     var Stream = require("stream");
     if (process.env.READABLE_STREAM === "disable" && Stream) {
       module2.exports = Stream.Readable;
@@ -6302,9 +6302,9 @@ var require_readable = __commonJS({
   }
 });
 
-// node_modules/@dabh/diagnostics/diagnostics.js
+// ../voicefinish.yj7PZtOF/src/node_modules/@dabh/diagnostics/diagnostics.js
 var require_diagnostics = __commonJS({
-  "node_modules/@dabh/diagnostics/diagnostics.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/@dabh/diagnostics/diagnostics.js"(exports2, module2) {
     var adapters = [];
     var modifiers = [];
     var logger4 = function devnull() {
@@ -6396,9 +6396,9 @@ var require_diagnostics = __commonJS({
   }
 });
 
-// node_modules/@dabh/diagnostics/node/production.js
+// ../voicefinish.yj7PZtOF/src/node_modules/@dabh/diagnostics/node/production.js
 var require_production = __commonJS({
-  "node_modules/@dabh/diagnostics/node/production.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/@dabh/diagnostics/node/production.js"(exports2, module2) {
     var create = require_diagnostics();
     var diagnostics = create(function prod(namespace, options) {
       options = options || {};
@@ -6412,9 +6412,9 @@ var require_production = __commonJS({
   }
 });
 
-// node_modules/@so-ric/colorspace/dist/index.cjs.js
+// ../voicefinish.yj7PZtOF/src/node_modules/@so-ric/colorspace/dist/index.cjs.js
 var require_index_cjs = __commonJS({
-  "node_modules/@so-ric/colorspace/dist/index.cjs.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/@so-ric/colorspace/dist/index.cjs.js"(exports2, module2) {
     "use strict";
     var cssKeywords = {
       aliceblue: [240, 248, 255],
@@ -7995,9 +7995,9 @@ var require_index_cjs = __commonJS({
   }
 });
 
-// node_modules/kuler/index.js
+// ../voicefinish.yj7PZtOF/src/node_modules/kuler/index.js
 var require_kuler = __commonJS({
-  "node_modules/kuler/index.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/kuler/index.js"(exports2, module2) {
     "use strict";
     function Kuler(text, color) {
       if (color) return new Kuler(text).style(color);
@@ -8038,9 +8038,9 @@ var require_kuler = __commonJS({
   }
 });
 
-// node_modules/@dabh/diagnostics/modifiers/namespace-ansi.js
+// ../voicefinish.yj7PZtOF/src/node_modules/@dabh/diagnostics/modifiers/namespace-ansi.js
 var require_namespace_ansi = __commonJS({
-  "node_modules/@dabh/diagnostics/modifiers/namespace-ansi.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/@dabh/diagnostics/modifiers/namespace-ansi.js"(exports2, module2) {
     var colorspace = require_index_cjs();
     var kuler = require_kuler();
     module2.exports = function ansiModifier(args, options) {
@@ -8052,9 +8052,9 @@ var require_namespace_ansi = __commonJS({
   }
 });
 
-// node_modules/enabled/index.js
+// ../voicefinish.yj7PZtOF/src/node_modules/enabled/index.js
 var require_enabled = __commonJS({
-  "node_modules/enabled/index.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/enabled/index.js"(exports2, module2) {
     "use strict";
     module2.exports = function enabled(name, variable) {
       if (!variable) return false;
@@ -8076,9 +8076,9 @@ var require_enabled = __commonJS({
   }
 });
 
-// node_modules/@dabh/diagnostics/adapters/index.js
+// ../voicefinish.yj7PZtOF/src/node_modules/@dabh/diagnostics/adapters/index.js
 var require_adapters = __commonJS({
-  "node_modules/@dabh/diagnostics/adapters/index.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/@dabh/diagnostics/adapters/index.js"(exports2, module2) {
     var enabled = require_enabled();
     module2.exports = function create(fn) {
       return function adapter(namespace) {
@@ -8092,9 +8092,9 @@ var require_adapters = __commonJS({
   }
 });
 
-// node_modules/@dabh/diagnostics/adapters/process.env.js
+// ../voicefinish.yj7PZtOF/src/node_modules/@dabh/diagnostics/adapters/process.env.js
 var require_process_env = __commonJS({
-  "node_modules/@dabh/diagnostics/adapters/process.env.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/@dabh/diagnostics/adapters/process.env.js"(exports2, module2) {
     var adapter = require_adapters();
     module2.exports = adapter(function processenv() {
       return process.env.DEBUG || process.env.DIAGNOSTICS;
@@ -8102,9 +8102,9 @@ var require_process_env = __commonJS({
   }
 });
 
-// node_modules/@dabh/diagnostics/logger/console.js
+// ../voicefinish.yj7PZtOF/src/node_modules/@dabh/diagnostics/logger/console.js
 var require_console2 = __commonJS({
-  "node_modules/@dabh/diagnostics/logger/console.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/@dabh/diagnostics/logger/console.js"(exports2, module2) {
     module2.exports = function(meta, messages) {
       try {
         Function.prototype.apply.call(console.log, console, messages);
@@ -8114,9 +8114,9 @@ var require_console2 = __commonJS({
   }
 });
 
-// node_modules/@dabh/diagnostics/node/development.js
+// ../voicefinish.yj7PZtOF/src/node_modules/@dabh/diagnostics/node/development.js
 var require_development = __commonJS({
-  "node_modules/@dabh/diagnostics/node/development.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/@dabh/diagnostics/node/development.js"(exports2, module2) {
     var create = require_diagnostics();
     var tty = require("tty").isatty(1);
     var diagnostics = create(function dev(namespace, options) {
@@ -8137,9 +8137,9 @@ var require_development = __commonJS({
   }
 });
 
-// node_modules/@dabh/diagnostics/node/index.js
+// ../voicefinish.yj7PZtOF/src/node_modules/@dabh/diagnostics/node/index.js
 var require_node2 = __commonJS({
-  "node_modules/@dabh/diagnostics/node/index.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/@dabh/diagnostics/node/index.js"(exports2, module2) {
     if (process.env.NODE_ENV === "production") {
       module2.exports = require_production();
     } else {
@@ -8148,9 +8148,9 @@ var require_node2 = __commonJS({
   }
 });
 
-// node_modules/winston/lib/winston/tail-file.js
+// ../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/tail-file.js
 var require_tail_file = __commonJS({
-  "node_modules/winston/lib/winston/tail-file.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/tail-file.js"(exports2, module2) {
     "use strict";
     var fs2 = require("fs");
     var { StringDecoder } = require("string_decoder");
@@ -8243,9 +8243,9 @@ var require_tail_file = __commonJS({
   }
 });
 
-// node_modules/winston/lib/winston/transports/file.js
+// ../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/transports/file.js
 var require_file = __commonJS({
-  "node_modules/winston/lib/winston/transports/file.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/transports/file.js"(exports2, module2) {
     "use strict";
     var fs2 = require("fs");
     var path = require("path");
@@ -8859,9 +8859,9 @@ var require_file = __commonJS({
   }
 });
 
-// node_modules/winston/lib/winston/transports/http.js
+// ../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/transports/http.js
 var require_http = __commonJS({
-  "node_modules/winston/lib/winston/transports/http.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/transports/http.js"(exports2, module2) {
     "use strict";
     var http = require("http");
     var https = require("https");
@@ -9077,9 +9077,9 @@ var require_http = __commonJS({
   }
 });
 
-// node_modules/is-stream/index.js
+// ../voicefinish.yj7PZtOF/src/node_modules/is-stream/index.js
 var require_is_stream = __commonJS({
-  "node_modules/is-stream/index.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/is-stream/index.js"(exports2, module2) {
     "use strict";
     var isStream = (stream) => stream !== null && typeof stream === "object" && typeof stream.pipe === "function";
     isStream.writable = (stream) => isStream(stream) && stream.writable !== false && typeof stream._write === "function" && typeof stream._writableState === "object";
@@ -9090,9 +9090,9 @@ var require_is_stream = __commonJS({
   }
 });
 
-// node_modules/winston/lib/winston/transports/stream.js
+// ../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/transports/stream.js
 var require_stream2 = __commonJS({
-  "node_modules/winston/lib/winston/transports/stream.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/transports/stream.js"(exports2, module2) {
     "use strict";
     var isStream = require_is_stream();
     var { MESSAGE } = require_triple_beam();
@@ -9139,9 +9139,9 @@ var require_stream2 = __commonJS({
   }
 });
 
-// node_modules/winston/lib/winston/transports/index.js
+// ../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/transports/index.js
 var require_transports = __commonJS({
-  "node_modules/winston/lib/winston/transports/index.js"(exports2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/transports/index.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "Console", {
       configurable: true,
@@ -9174,9 +9174,9 @@ var require_transports = __commonJS({
   }
 });
 
-// node_modules/winston/lib/winston/config/index.js
+// ../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/config/index.js
 var require_config2 = __commonJS({
-  "node_modules/winston/lib/winston/config/index.js"(exports2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/config/index.js"(exports2) {
     "use strict";
     var logform = require_logform();
     var { configs } = require_triple_beam();
@@ -9187,9 +9187,9 @@ var require_config2 = __commonJS({
   }
 });
 
-// node_modules/async/eachOf.js
+// ../voicefinish.yj7PZtOF/src/node_modules/async/eachOf.js
 var require_eachOf = __commonJS({
-  "node_modules/async/eachOf.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/async/eachOf.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -9244,9 +9244,9 @@ var require_eachOf = __commonJS({
   }
 });
 
-// node_modules/async/internal/withoutIndex.js
+// ../voicefinish.yj7PZtOF/src/node_modules/async/internal/withoutIndex.js
 var require_withoutIndex = __commonJS({
-  "node_modules/async/internal/withoutIndex.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/async/internal/withoutIndex.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -9259,9 +9259,9 @@ var require_withoutIndex = __commonJS({
   }
 });
 
-// node_modules/async/forEach.js
+// ../voicefinish.yj7PZtOF/src/node_modules/async/forEach.js
 var require_forEach = __commonJS({
-  "node_modules/async/forEach.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/async/forEach.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -9285,9 +9285,9 @@ var require_forEach = __commonJS({
   }
 });
 
-// node_modules/fn.name/index.js
+// ../voicefinish.yj7PZtOF/src/node_modules/fn.name/index.js
 var require_fn = __commonJS({
-  "node_modules/fn.name/index.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/fn.name/index.js"(exports2, module2) {
     "use strict";
     var toString = Object.prototype.toString;
     module2.exports = function name(fn) {
@@ -9308,9 +9308,9 @@ var require_fn = __commonJS({
   }
 });
 
-// node_modules/one-time/index.js
+// ../voicefinish.yj7PZtOF/src/node_modules/one-time/index.js
 var require_one_time = __commonJS({
-  "node_modules/one-time/index.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/one-time/index.js"(exports2, module2) {
     "use strict";
     var name = require_fn();
     module2.exports = function one(fn) {
@@ -9328,9 +9328,9 @@ var require_one_time = __commonJS({
   }
 });
 
-// node_modules/stack-trace/lib/stack-trace.js
+// ../voicefinish.yj7PZtOF/src/node_modules/stack-trace/lib/stack-trace.js
 var require_stack_trace = __commonJS({
-  "node_modules/stack-trace/lib/stack-trace.js"(exports2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/stack-trace/lib/stack-trace.js"(exports2) {
     exports2.get = function(belowFn) {
       var oldLimit = Error.stackTraceLimit;
       Error.stackTraceLimit = Infinity;
@@ -9451,9 +9451,9 @@ var require_stack_trace = __commonJS({
   }
 });
 
-// node_modules/winston/lib/winston/exception-stream.js
+// ../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/exception-stream.js
 var require_exception_stream = __commonJS({
-  "node_modules/winston/lib/winston/exception-stream.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/exception-stream.js"(exports2, module2) {
     "use strict";
     var { Writable } = require_readable();
     module2.exports = class ExceptionStream extends Writable {
@@ -9491,9 +9491,9 @@ var require_exception_stream = __commonJS({
   }
 });
 
-// node_modules/winston/lib/winston/exception-handler.js
+// ../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/exception-handler.js
 var require_exception_handler = __commonJS({
-  "node_modules/winston/lib/winston/exception-handler.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/exception-handler.js"(exports2, module2) {
     "use strict";
     var os = require("os");
     var asyncForEach = require_forEach();
@@ -9689,9 +9689,9 @@ var require_exception_handler = __commonJS({
   }
 });
 
-// node_modules/winston/lib/winston/rejection-stream.js
+// ../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/rejection-stream.js
 var require_rejection_stream = __commonJS({
-  "node_modules/winston/lib/winston/rejection-stream.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/rejection-stream.js"(exports2, module2) {
     "use strict";
     var { Writable } = require_readable();
     module2.exports = class RejectionStream extends Writable {
@@ -9729,9 +9729,9 @@ var require_rejection_stream = __commonJS({
   }
 });
 
-// node_modules/winston/lib/winston/rejection-handler.js
+// ../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/rejection-handler.js
 var require_rejection_handler = __commonJS({
-  "node_modules/winston/lib/winston/rejection-handler.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/rejection-handler.js"(exports2, module2) {
     "use strict";
     var os = require("os");
     var asyncForEach = require_forEach();
@@ -9933,9 +9933,9 @@ var require_rejection_handler = __commonJS({
   }
 });
 
-// node_modules/winston/lib/winston/profiler.js
+// ../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/profiler.js
 var require_profiler = __commonJS({
-  "node_modules/winston/lib/winston/profiler.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/profiler.js"(exports2, module2) {
     "use strict";
     var Profiler = class {
       /**
@@ -9975,9 +9975,9 @@ var require_profiler = __commonJS({
   }
 });
 
-// node_modules/winston/lib/winston/logger.js
+// ../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/logger.js
 var require_logger = __commonJS({
-  "node_modules/winston/lib/winston/logger.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/logger.js"(exports2, module2) {
     "use strict";
     var { Stream, Transform } = require_readable();
     var asyncForEach = require_forEach();
@@ -10513,9 +10513,9 @@ var require_logger = __commonJS({
   }
 });
 
-// node_modules/winston/lib/winston/create-logger.js
+// ../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/create-logger.js
 var require_create_logger = __commonJS({
-  "node_modules/winston/lib/winston/create-logger.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/create-logger.js"(exports2, module2) {
     "use strict";
     var { LEVEL } = require_triple_beam();
     var config = require_config2();
@@ -10569,9 +10569,9 @@ var require_create_logger = __commonJS({
   }
 });
 
-// node_modules/winston/lib/winston/container.js
+// ../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/container.js
 var require_container = __commonJS({
-  "node_modules/winston/lib/winston/container.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/container.js"(exports2, module2) {
     "use strict";
     var createLogger = require_create_logger();
     module2.exports = class Container {
@@ -10665,9 +10665,9 @@ var require_container = __commonJS({
   }
 });
 
-// node_modules/winston/lib/winston.js
+// ../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston.js
 var require_winston = __commonJS({
-  "node_modules/winston/lib/winston.js"(exports2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston.js"(exports2) {
     "use strict";
     var logform = require_logform();
     var { warn } = require_common();
@@ -10752,9 +10752,9 @@ var require_winston = __commonJS({
   }
 });
 
-// node_modules/object-hash/index.js
+// ../voicefinish.yj7PZtOF/src/node_modules/object-hash/index.js
 var require_object_hash = __commonJS({
-  "node_modules/object-hash/index.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/object-hash/index.js"(exports2, module2) {
     "use strict";
     var crypto = require("crypto");
     exports2 = module2.exports = objectHash;
@@ -11130,9 +11130,9 @@ var require_object_hash = __commonJS({
   }
 });
 
-// node_modules/moment/moment.js
+// ../voicefinish.yj7PZtOF/src/node_modules/moment/moment.js
 var require_moment = __commonJS({
-  "node_modules/moment/moment.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/moment/moment.js"(exports2, module2) {
     (function(global2, factory) {
       typeof exports2 === "object" && typeof module2 !== "undefined" ? module2.exports = factory() : typeof define === "function" && define.amd ? define(factory) : global2.moment = factory();
     })(exports2, (function() {
@@ -15298,9 +15298,9 @@ var require_moment = __commonJS({
   }
 });
 
-// node_modules/file-stream-rotator/FileStreamRotator.js
+// ../voicefinish.yj7PZtOF/src/node_modules/file-stream-rotator/FileStreamRotator.js
 var require_FileStreamRotator = __commonJS({
-  "node_modules/file-stream-rotator/FileStreamRotator.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/file-stream-rotator/FileStreamRotator.js"(exports2, module2) {
     "use strict";
     var fs2 = require("fs");
     var path = require("path");
@@ -15749,9 +15749,9 @@ var require_FileStreamRotator = __commonJS({
   }
 });
 
-// node_modules/winston-daily-rotate-file/daily-rotate-file.js
+// ../voicefinish.yj7PZtOF/src/node_modules/winston-daily-rotate-file/daily-rotate-file.js
 var require_daily_rotate_file = __commonJS({
-  "node_modules/winston-daily-rotate-file/daily-rotate-file.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/winston-daily-rotate-file/daily-rotate-file.js"(exports2, module2) {
     var fs2 = require("fs");
     var os = require("os");
     var path = require("path");
@@ -16050,9 +16050,9 @@ var require_daily_rotate_file = __commonJS({
   }
 });
 
-// node_modules/winston-daily-rotate-file/index.js
+// ../voicefinish.yj7PZtOF/src/node_modules/winston-daily-rotate-file/index.js
 var require_winston_daily_rotate_file = __commonJS({
-  "node_modules/winston-daily-rotate-file/index.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/winston-daily-rotate-file/index.js"(exports2, module2) {
     var winston2 = require_winston();
     var DailyRotateFile2 = require_daily_rotate_file();
     winston2.transports.DailyRotateFile = DailyRotateFile2;
@@ -16060,7 +16060,7 @@ var require_winston_daily_rotate_file = __commonJS({
   }
 });
 
-// node_modules/@eniac/flexdesigner/dist/logger.js
+// ../voicefinish.yj7PZtOF/src/node_modules/@eniac/flexdesigner/dist/logger.js
 function safeStringify(obj, space = 2) {
   const seen = /* @__PURE__ */ new WeakSet();
   return JSON.stringify(obj, function(key, value) {
@@ -16169,7 +16169,7 @@ function createMainLogger() {
 }
 var import_winston, import_winston_daily_rotate_file, import_fs, import_url, cachedLogger, logDir, logger_default;
 var init_logger = __esm({
-  "node_modules/@eniac/flexdesigner/dist/logger.js"() {
+  "../voicefinish.yj7PZtOF/src/node_modules/@eniac/flexdesigner/dist/logger.js"() {
     import_winston = __toESM(require_winston());
     import_winston_daily_rotate_file = __toESM(require_winston_daily_rotate_file());
     import_fs = __toESM(require("fs"));
@@ -16192,9 +16192,9 @@ var init_logger = __esm({
   }
 });
 
-// node_modules/ws/lib/constants.js
+// ../voicefinish.yj7PZtOF/src/node_modules/ws/lib/constants.js
 var require_constants = __commonJS({
-  "node_modules/ws/lib/constants.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/ws/lib/constants.js"(exports2, module2) {
     "use strict";
     var BINARY_TYPES = ["nodebuffer", "arraybuffer", "fragments"];
     var hasBlob = typeof Blob !== "undefined";
@@ -16215,9 +16215,9 @@ var require_constants = __commonJS({
   }
 });
 
-// node_modules/ws/lib/buffer-util.js
+// ../voicefinish.yj7PZtOF/src/node_modules/ws/lib/buffer-util.js
 var require_buffer_util = __commonJS({
-  "node_modules/ws/lib/buffer-util.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/ws/lib/buffer-util.js"(exports2, module2) {
     "use strict";
     var { websocketMask, websocketUnmask } = require("http");
     var {
@@ -16303,9 +16303,9 @@ var require_buffer_util = __commonJS({
   }
 });
 
-// node_modules/ws/lib/limiter.js
+// ../voicefinish.yj7PZtOF/src/node_modules/ws/lib/limiter.js
 var require_limiter = __commonJS({
-  "node_modules/ws/lib/limiter.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/ws/lib/limiter.js"(exports2, module2) {
     "use strict";
     var kDone = /* @__PURE__ */ Symbol("kDone");
     var kRun = /* @__PURE__ */ Symbol("kRun");
@@ -16353,9 +16353,9 @@ var require_limiter = __commonJS({
   }
 });
 
-// node_modules/ws/lib/permessage-deflate.js
+// ../voicefinish.yj7PZtOF/src/node_modules/ws/lib/permessage-deflate.js
 var require_permessage_deflate = __commonJS({
-  "node_modules/ws/lib/permessage-deflate.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/ws/lib/permessage-deflate.js"(exports2, module2) {
     "use strict";
     var zlib = require("zlib");
     var bufferUtil = require_buffer_util();
@@ -16735,9 +16735,9 @@ var require_permessage_deflate = __commonJS({
   }
 });
 
-// node_modules/ws/lib/validation.js
+// ../voicefinish.yj7PZtOF/src/node_modules/ws/lib/validation.js
 var require_validation = __commonJS({
-  "node_modules/ws/lib/validation.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/ws/lib/validation.js"(exports2, module2) {
     "use strict";
     var { isUtf8 } = require("buffer");
     var { hasBlob } = require_constants();
@@ -16936,9 +16936,9 @@ var require_validation = __commonJS({
   }
 });
 
-// node_modules/ws/lib/receiver.js
+// ../voicefinish.yj7PZtOF/src/node_modules/ws/lib/receiver.js
 var require_receiver = __commonJS({
-  "node_modules/ws/lib/receiver.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/ws/lib/receiver.js"(exports2, module2) {
     "use strict";
     var { Writable } = require("stream");
     var PerMessageDeflate2 = require_permessage_deflate();
@@ -17570,9 +17570,9 @@ var require_receiver = __commonJS({
   }
 });
 
-// node_modules/ws/lib/sender.js
+// ../voicefinish.yj7PZtOF/src/node_modules/ws/lib/sender.js
 var require_sender = __commonJS({
-  "node_modules/ws/lib/sender.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/ws/lib/sender.js"(exports2, module2) {
     "use strict";
     var { Duplex } = require("stream");
     var { randomFillSync: randomFillSync2 } = require("crypto");
@@ -18066,9 +18066,9 @@ var require_sender = __commonJS({
   }
 });
 
-// node_modules/ws/lib/event-target.js
+// ../voicefinish.yj7PZtOF/src/node_modules/ws/lib/event-target.js
 var require_event_target = __commonJS({
-  "node_modules/ws/lib/event-target.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/ws/lib/event-target.js"(exports2, module2) {
     "use strict";
     var { kForOnEventAttribute, kListener } = require_constants();
     var kCode = /* @__PURE__ */ Symbol("kCode");
@@ -18295,9 +18295,9 @@ var require_event_target = __commonJS({
   }
 });
 
-// node_modules/ws/lib/extension.js
+// ../voicefinish.yj7PZtOF/src/node_modules/ws/lib/extension.js
 var require_extension = __commonJS({
-  "node_modules/ws/lib/extension.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/ws/lib/extension.js"(exports2, module2) {
     "use strict";
     var { tokenChars } = require_validation();
     function push(dest, name, elem) {
@@ -18448,9 +18448,9 @@ var require_extension = __commonJS({
   }
 });
 
-// node_modules/ws/lib/websocket.js
+// ../voicefinish.yj7PZtOF/src/node_modules/ws/lib/websocket.js
 var require_websocket = __commonJS({
-  "node_modules/ws/lib/websocket.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/ws/lib/websocket.js"(exports2, module2) {
     "use strict";
     var EventEmitter = require("events");
     var https = require("https");
@@ -19390,9 +19390,9 @@ var require_websocket = __commonJS({
   }
 });
 
-// node_modules/ws/lib/stream.js
+// ../voicefinish.yj7PZtOF/src/node_modules/ws/lib/stream.js
 var require_stream3 = __commonJS({
-  "node_modules/ws/lib/stream.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/ws/lib/stream.js"(exports2, module2) {
     "use strict";
     var WebSocket2 = require_websocket();
     var { Duplex } = require("stream");
@@ -19488,9 +19488,9 @@ var require_stream3 = __commonJS({
   }
 });
 
-// node_modules/ws/lib/subprotocol.js
+// ../voicefinish.yj7PZtOF/src/node_modules/ws/lib/subprotocol.js
 var require_subprotocol = __commonJS({
-  "node_modules/ws/lib/subprotocol.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/ws/lib/subprotocol.js"(exports2, module2) {
     "use strict";
     var { tokenChars } = require_validation();
     function parse(header) {
@@ -19533,9 +19533,9 @@ var require_subprotocol = __commonJS({
   }
 });
 
-// node_modules/ws/lib/websocket-server.js
+// ../voicefinish.yj7PZtOF/src/node_modules/ws/lib/websocket-server.js
 var require_websocket_server = __commonJS({
-  "node_modules/ws/lib/websocket-server.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/ws/lib/websocket-server.js"(exports2, module2) {
     "use strict";
     var EventEmitter = require("events");
     var http = require("http");
@@ -19937,10 +19937,10 @@ var require_websocket_server = __commonJS({
   }
 });
 
-// node_modules/ws/wrapper.mjs
+// ../voicefinish.yj7PZtOF/src/node_modules/ws/wrapper.mjs
 var import_stream, import_extension, import_permessage_deflate, import_receiver, import_sender, import_subprotocol, import_websocket, import_websocket_server, wrapper_default;
 var init_wrapper = __esm({
-  "node_modules/ws/wrapper.mjs"() {
+  "../voicefinish.yj7PZtOF/src/node_modules/ws/wrapper.mjs"() {
     import_stream = __toESM(require_stream3(), 1);
     import_extension = __toESM(require_extension(), 1);
     import_permessage_deflate = __toESM(require_permessage_deflate(), 1);
@@ -19953,13 +19953,13 @@ var init_wrapper = __esm({
   }
 });
 
-// node_modules/uuid/dist/esm/stringify.js
+// ../voicefinish.yj7PZtOF/src/node_modules/uuid/dist/esm/stringify.js
 function unsafeStringify(arr, offset = 0) {
   return (byteToHex[arr[offset + 0]] + byteToHex[arr[offset + 1]] + byteToHex[arr[offset + 2]] + byteToHex[arr[offset + 3]] + "-" + byteToHex[arr[offset + 4]] + byteToHex[arr[offset + 5]] + "-" + byteToHex[arr[offset + 6]] + byteToHex[arr[offset + 7]] + "-" + byteToHex[arr[offset + 8]] + byteToHex[arr[offset + 9]] + "-" + byteToHex[arr[offset + 10]] + byteToHex[arr[offset + 11]] + byteToHex[arr[offset + 12]] + byteToHex[arr[offset + 13]] + byteToHex[arr[offset + 14]] + byteToHex[arr[offset + 15]]).toLowerCase();
 }
 var byteToHex;
 var init_stringify = __esm({
-  "node_modules/uuid/dist/esm/stringify.js"() {
+  "../voicefinish.yj7PZtOF/src/node_modules/uuid/dist/esm/stringify.js"() {
     byteToHex = [];
     for (let i = 0; i < 256; ++i) {
       byteToHex.push((i + 256).toString(16).slice(1));
@@ -19967,7 +19967,7 @@ var init_stringify = __esm({
   }
 });
 
-// node_modules/uuid/dist/esm/rng.js
+// ../voicefinish.yj7PZtOF/src/node_modules/uuid/dist/esm/rng.js
 function rng() {
   if (poolPtr > rnds8Pool.length - 16) {
     (0, import_crypto.randomFillSync)(rnds8Pool);
@@ -19977,23 +19977,23 @@ function rng() {
 }
 var import_crypto, rnds8Pool, poolPtr;
 var init_rng = __esm({
-  "node_modules/uuid/dist/esm/rng.js"() {
+  "../voicefinish.yj7PZtOF/src/node_modules/uuid/dist/esm/rng.js"() {
     import_crypto = require("crypto");
     rnds8Pool = new Uint8Array(256);
     poolPtr = rnds8Pool.length;
   }
 });
 
-// node_modules/uuid/dist/esm/native.js
+// ../voicefinish.yj7PZtOF/src/node_modules/uuid/dist/esm/native.js
 var import_crypto2, native_default;
 var init_native = __esm({
-  "node_modules/uuid/dist/esm/native.js"() {
+  "../voicefinish.yj7PZtOF/src/node_modules/uuid/dist/esm/native.js"() {
     import_crypto2 = require("crypto");
     native_default = { randomUUID: import_crypto2.randomUUID };
   }
 });
 
-// node_modules/uuid/dist/esm/v4.js
+// ../voicefinish.yj7PZtOF/src/node_modules/uuid/dist/esm/v4.js
 function v4(options, buf, offset) {
   if (native_default.randomUUID && !buf && !options) {
     return native_default.randomUUID();
@@ -20019,7 +20019,7 @@ function v4(options, buf, offset) {
 }
 var v4_default;
 var init_v4 = __esm({
-  "node_modules/uuid/dist/esm/v4.js"() {
+  "../voicefinish.yj7PZtOF/src/node_modules/uuid/dist/esm/v4.js"() {
     init_native();
     init_rng();
     init_stringify();
@@ -20027,17 +20027,17 @@ var init_v4 = __esm({
   }
 });
 
-// node_modules/uuid/dist/esm/index.js
+// ../voicefinish.yj7PZtOF/src/node_modules/uuid/dist/esm/index.js
 var init_esm = __esm({
-  "node_modules/uuid/dist/esm/index.js"() {
+  "../voicefinish.yj7PZtOF/src/node_modules/uuid/dist/esm/index.js"() {
     init_v4();
   }
 });
 
-// node_modules/@eniac/flexdesigner/dist/transport.js
+// ../voicefinish.yj7PZtOF/src/node_modules/@eniac/flexdesigner/dist/transport.js
 var __awaiter, logger, PluginTransport, transport_default;
 var init_transport = __esm({
-  "node_modules/@eniac/flexdesigner/dist/transport.js"() {
+  "../voicefinish.yj7PZtOF/src/node_modules/@eniac/flexdesigner/dist/transport.js"() {
     init_wrapper();
     init_logger();
     init_esm();
@@ -20229,9 +20229,9 @@ var init_transport = __esm({
   }
 });
 
-// node_modules/minimist/index.js
+// ../voicefinish.yj7PZtOF/src/node_modules/minimist/index.js
 var require_minimist = __commonJS({
-  "node_modules/minimist/index.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/minimist/index.js"(exports2, module2) {
     "use strict";
     function hasKey(obj, keys2) {
       var o = obj;
@@ -20451,10 +20451,10 @@ var require_minimist = __commonJS({
   }
 });
 
-// node_modules/@eniac/flexdesigner/dist/plugin_client.js
+// ../voicefinish.yj7PZtOF/src/node_modules/@eniac/flexdesigner/dist/plugin_client.js
 var import_minimist, logger2, uiLogger, DynamicKey, Plugin, plugin, plugin_client_default;
 var init_plugin_client = __esm({
-  "node_modules/@eniac/flexdesigner/dist/plugin_client.js"() {
+  "../voicefinish.yj7PZtOF/src/node_modules/@eniac/flexdesigner/dist/plugin_client.js"() {
     init_logger();
     init_transport();
     import_minimist = __toESM(require_minimist());
@@ -21145,7 +21145,7 @@ var init_plugin_client = __esm({
   }
 });
 
-// node_modules/@eniac/flexdesigner/dist/index.js
+// ../voicefinish.yj7PZtOF/src/node_modules/@eniac/flexdesigner/dist/index.js
 var dist_exports = {};
 __export(dist_exports, {
   logger: () => logger_default,
@@ -21155,12 +21155,82 @@ __export(dist_exports, {
 });
 var import_url2, resourcesPath, pluginPath;
 var init_dist = __esm({
-  "node_modules/@eniac/flexdesigner/dist/index.js"() {
+  "../voicefinish.yj7PZtOF/src/node_modules/@eniac/flexdesigner/dist/index.js"() {
     init_plugin_client();
     init_logger();
     import_url2 = require("url");
     resourcesPath = (0, import_url2.fileURLToPath)(new URL("../resources", bundleURL));
     pluginPath = (0, import_url2.fileURLToPath)(new URL("../", bundleURL));
+  }
+});
+
+// rollout-reader.js
+var require_rollout_reader = __commonJS({
+  "rollout-reader.js"(exports2, module2) {
+    var fs2 = require("node:fs");
+    var B = 128 * 1024;
+    var MAX = 2 * 1024 * 1024;
+    function reader(marker, initial, consume) {
+      let c;
+      const re = new RegExp('(?:^|\\n)\\{"timestamp":"[^"\\n]{1,50}","type":"event_msg","payload":\\{"type":"' + marker + '"', "g");
+      async function beginning(h, size) {
+        let lastNewline = -1, pos = size, overlap = Buffer.alloc(0);
+        while (pos > 0) {
+          const n = Math.min(pos, B), buf = Buffer.allocUnsafe(n);
+          pos -= n;
+          const got = await h.read(buf, 0, n, pos);
+          const part = buf.subarray(0, got.bytesRead);
+          const hay = Buffer.concat([part, overlap]).toString("latin1");
+          if (lastNewline === -1 && part.includes(10)) lastNewline = pos + part.lastIndexOf(10);
+          re.lastIndex = 0;
+          let m, chosen = -1;
+          while (m = re.exec(hay)) if (pos + m.index + m[0].length < lastNewline && (m.index || pos === 0 || m[0][0] === "\n")) chosen = pos + m.index + (m[0][0] === "\n" ? 1 : 0);
+          if (chosen >= 0) return chosen;
+          overlap = part.subarray(0, 180);
+        }
+        return 0;
+      }
+      return async function(file) {
+        if (!file) return initial();
+        const h = await fs2.promises.open(file, "r");
+        try {
+          const { ino, size } = await h.stat();
+          if (c?.file !== file || c.ino !== ino || size < c.off) c = { file, ino, off: await beginning(h, size), rest: Buffer.alloc(0), skip: false, state: initial() };
+          while (c.off < size) {
+            const len = Math.min(B, size - c.off), b = Buffer.allocUnsafe(len);
+            const r = await h.read(b, 0, len, c.off);
+            if (!r.bytesRead) break;
+            c.off += r.bytesRead;
+            let start = 0;
+            for (let i = 0; i <= r.bytesRead; i++) {
+              if (i < r.bytesRead && b[i] !== 10) continue;
+              const piece = b.subarray(start, i);
+              if (!c.skip) {
+                if (c.rest.length + piece.length > MAX) {
+                  c.skip = true;
+                  c.rest = Buffer.alloc(0);
+                } else if (piece.length) c.rest = Buffer.concat([c.rest, piece]);
+              }
+              if (i < r.bytesRead) {
+                if (!c.skip && c.rest.length) {
+                  try {
+                    consume(c.state, JSON.parse(c.rest.toString()));
+                  } catch {
+                  }
+                }
+                c.skip = false;
+                c.rest = Buffer.alloc(0);
+              }
+              start = i + 1;
+            }
+          }
+          return c.state;
+        } finally {
+          await h.close();
+        }
+      };
+    }
+    module2.exports = { reader };
   }
 });
 
@@ -21174,14 +21244,26 @@ var require_status_source = __commonJS({
       require("node:child_process").execFile
     );
     var home = process.env.CODEX_HOME || path.join(os.homedir(), ".codex");
-    var sql = `SELECT model, reasoning_effort AS effort FROM threads
+    var { reader } = require_rollout_reader();
+    var tierReader = reader("thread_settings_applied", () => ({ tier: null }), (s, r) => {
+      if (r.type !== "event_msg" || r.payload?.type !== "thread_settings_applied") return;
+      const t = r.payload.thread_settings;
+      if (t?.model && t.model !== s.model) {
+        s.model = t.model;
+        s.effort = null;
+        s.tier = null;
+      }
+      if (typeof t?.reasoning_effort === "string") s.effort = t.reasoning_effort;
+      if (t && Object.hasOwn(t, "service_tier")) s.tier = t.service_tier;
+    });
+    var sql = `SELECT rollout_path, model, reasoning_effort AS effort FROM threads
 WHERE archived=0 AND originator='Codex Desktop' AND thread_source='user'
 AND attached_thread_parent_id IS NULL
 ORDER BY recency_at_ms DESC, updated_at_ms DESC, id DESC LIMIT 1`;
     async function read2(dir = home) {
       const db = fs2.readdirSync(dir).filter((n) => /^state_\d+\.sqlite$/.test(n)).sort((a, b) => parseInt(b.slice(6)) - parseInt(a.slice(6)))[0];
       if (!db) throw Error("No Codex database");
-      const { stdout } = await execFile(
+      const query = (statement) => execFile(
         "/usr/bin/sqlite3",
         [
           "-init",
@@ -21191,29 +21273,44 @@ ORDER BY recency_at_ms DESC, updated_at_ms DESC, id DESC LIMIT 1`;
           "-cmd",
           ".timeout 500",
           path.join(dir, db),
-          sql
+          statement
         ],
         { timeout: 2e3, maxBuffer: 8192 }
       );
+      let result;
+      try {
+        result = await query(sql);
+      } catch (e) {
+        if (!String(e.stderr || "").includes("no such column: rollout_path")) throw e;
+        result = await query(sql.replace("rollout_path, ", ""));
+      }
+      const stdout = result.stdout;
       const row = JSON.parse(stdout.trim() || "[]")[0];
       if (!row?.model) return null;
+      const { rollout_path, ...meta } = row;
+      const settings = await tierReader(rollout_path).catch(() => ({}));
+      const { tier } = settings;
+      if (settings.model && settings.effort) {
+        meta.model = settings.model;
+        meta.effort = settings.effort;
+      }
       let levels = [];
       try {
         const catalog = JSON.parse(
           fs2.readFileSync(path.join(dir, "models_cache.json"), "utf8")
         );
-        levels = catalog.models.find((m) => m.slug === row.model)?.supported_reasoning_levels?.map((x) => x.effort) || [];
+        levels = catalog.models.find((m) => m.slug === meta.model)?.supported_reasoning_levels?.map((x) => x.effort) || [];
       } catch {
       }
-      return { ...row, levels, index: levels.indexOf(row.effort) };
+      return { ...meta, fast: tier === "priority" || tier === "fast", levels, index: levels.indexOf(meta.effort) };
     }
-    module2.exports = { read: read2 };
+    module2.exports = { read: read2, tierReader };
   }
 });
 
-// node_modules/pngjs/lib/chunkstream.js
+// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/chunkstream.js
 var require_chunkstream = __commonJS({
-  "node_modules/pngjs/lib/chunkstream.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/chunkstream.js"(exports2, module2) {
     "use strict";
     var util = require("util");
     var Stream = require("stream");
@@ -21349,9 +21446,9 @@ var require_chunkstream = __commonJS({
   }
 });
 
-// node_modules/pngjs/lib/interlace.js
+// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/interlace.js
 var require_interlace = __commonJS({
-  "node_modules/pngjs/lib/interlace.js"(exports2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/interlace.js"(exports2) {
     "use strict";
     var imagePasses = [
       {
@@ -21432,9 +21529,9 @@ var require_interlace = __commonJS({
   }
 });
 
-// node_modules/pngjs/lib/paeth-predictor.js
+// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/paeth-predictor.js
 var require_paeth_predictor = __commonJS({
-  "node_modules/pngjs/lib/paeth-predictor.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/paeth-predictor.js"(exports2, module2) {
     "use strict";
     module2.exports = function paethPredictor(left, above, upLeft) {
       let paeth = left + above - upLeft;
@@ -21452,9 +21549,9 @@ var require_paeth_predictor = __commonJS({
   }
 });
 
-// node_modules/pngjs/lib/filter-parse.js
+// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/filter-parse.js
 var require_filter_parse = __commonJS({
-  "node_modules/pngjs/lib/filter-parse.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/filter-parse.js"(exports2, module2) {
     "use strict";
     var interlaceUtils = require_interlace();
     var paethPredictor = require_paeth_predictor();
@@ -21593,9 +21690,9 @@ var require_filter_parse = __commonJS({
   }
 });
 
-// node_modules/pngjs/lib/filter-parse-async.js
+// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/filter-parse-async.js
 var require_filter_parse_async = __commonJS({
-  "node_modules/pngjs/lib/filter-parse-async.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/filter-parse-async.js"(exports2, module2) {
     "use strict";
     var util = require("util");
     var ChunkStream = require_chunkstream();
@@ -21619,9 +21716,9 @@ var require_filter_parse_async = __commonJS({
   }
 });
 
-// node_modules/pngjs/lib/constants.js
+// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/constants.js
 var require_constants2 = __commonJS({
-  "node_modules/pngjs/lib/constants.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/constants.js"(exports2, module2) {
     "use strict";
     module2.exports = {
       PNG_SIGNATURE: [137, 80, 78, 71, 13, 10, 26, 10],
@@ -21654,9 +21751,9 @@ var require_constants2 = __commonJS({
   }
 });
 
-// node_modules/pngjs/lib/crc.js
+// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/crc.js
 var require_crc = __commonJS({
-  "node_modules/pngjs/lib/crc.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/crc.js"(exports2, module2) {
     "use strict";
     var crcTable = [];
     (function() {
@@ -21694,9 +21791,9 @@ var require_crc = __commonJS({
   }
 });
 
-// node_modules/pngjs/lib/parser.js
+// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/parser.js
 var require_parser = __commonJS({
-  "node_modules/pngjs/lib/parser.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/parser.js"(exports2, module2) {
     "use strict";
     var constants = require_constants2();
     var CrcCalculator = require_crc();
@@ -21915,9 +22012,9 @@ var require_parser = __commonJS({
   }
 });
 
-// node_modules/pngjs/lib/bitmapper.js
+// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/bitmapper.js
 var require_bitmapper = __commonJS({
-  "node_modules/pngjs/lib/bitmapper.js"(exports2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/bitmapper.js"(exports2) {
     "use strict";
     var interlaceUtils = require_interlace();
     var pixelBppMapper = [
@@ -22163,9 +22260,9 @@ var require_bitmapper = __commonJS({
   }
 });
 
-// node_modules/pngjs/lib/format-normaliser.js
+// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/format-normaliser.js
 var require_format_normaliser = __commonJS({
-  "node_modules/pngjs/lib/format-normaliser.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/format-normaliser.js"(exports2, module2) {
     "use strict";
     function dePalette(indata, outdata, width, height, palette) {
       let pxPos = 0;
@@ -22244,9 +22341,9 @@ var require_format_normaliser = __commonJS({
   }
 });
 
-// node_modules/pngjs/lib/parser-async.js
+// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/parser-async.js
 var require_parser_async = __commonJS({
-  "node_modules/pngjs/lib/parser-async.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/parser-async.js"(exports2, module2) {
     "use strict";
     var util = require("util");
     var zlib = require("zlib");
@@ -22374,9 +22471,9 @@ var require_parser_async = __commonJS({
   }
 });
 
-// node_modules/pngjs/lib/bitpacker.js
+// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/bitpacker.js
 var require_bitpacker = __commonJS({
-  "node_modules/pngjs/lib/bitpacker.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/bitpacker.js"(exports2, module2) {
     "use strict";
     var constants = require_constants2();
     module2.exports = function(dataIn, width, height, options) {
@@ -22524,9 +22621,9 @@ var require_bitpacker = __commonJS({
   }
 });
 
-// node_modules/pngjs/lib/filter-pack.js
+// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/filter-pack.js
 var require_filter_pack = __commonJS({
-  "node_modules/pngjs/lib/filter-pack.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/filter-pack.js"(exports2, module2) {
     "use strict";
     var paethPredictor = require_paeth_predictor();
     function filterNone(pxData, pxPos, byteWidth, rawData, rawPos) {
@@ -22666,9 +22763,9 @@ var require_filter_pack = __commonJS({
   }
 });
 
-// node_modules/pngjs/lib/packer.js
+// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/packer.js
 var require_packer = __commonJS({
-  "node_modules/pngjs/lib/packer.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/packer.js"(exports2, module2) {
     "use strict";
     var constants = require_constants2();
     var CrcStream = require_crc();
@@ -22766,9 +22863,9 @@ var require_packer = __commonJS({
   }
 });
 
-// node_modules/pngjs/lib/packer-async.js
+// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/packer-async.js
 var require_packer_async = __commonJS({
-  "node_modules/pngjs/lib/packer-async.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/packer-async.js"(exports2, module2) {
     "use strict";
     var util = require("util");
     var Stream = require("stream");
@@ -22808,9 +22905,9 @@ var require_packer_async = __commonJS({
   }
 });
 
-// node_modules/pngjs/lib/sync-inflate.js
+// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/sync-inflate.js
 var require_sync_inflate = __commonJS({
-  "node_modules/pngjs/lib/sync-inflate.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/sync-inflate.js"(exports2, module2) {
     "use strict";
     var assert = require("assert").ok;
     var zlib = require("zlib");
@@ -22945,9 +23042,9 @@ var require_sync_inflate = __commonJS({
   }
 });
 
-// node_modules/pngjs/lib/sync-reader.js
+// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/sync-reader.js
 var require_sync_reader = __commonJS({
-  "node_modules/pngjs/lib/sync-reader.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/sync-reader.js"(exports2, module2) {
     "use strict";
     var SyncReader = module2.exports = function(buffer) {
       this._buffer = buffer;
@@ -22983,9 +23080,9 @@ var require_sync_reader = __commonJS({
   }
 });
 
-// node_modules/pngjs/lib/filter-parse-sync.js
+// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/filter-parse-sync.js
 var require_filter_parse_sync = __commonJS({
-  "node_modules/pngjs/lib/filter-parse-sync.js"(exports2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/filter-parse-sync.js"(exports2) {
     "use strict";
     var SyncReader = require_sync_reader();
     var Filter = require_filter_parse();
@@ -23007,9 +23104,9 @@ var require_filter_parse_sync = __commonJS({
   }
 });
 
-// node_modules/pngjs/lib/parser-sync.js
+// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/parser-sync.js
 var require_parser_sync = __commonJS({
-  "node_modules/pngjs/lib/parser-sync.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/parser-sync.js"(exports2, module2) {
     "use strict";
     var hasSyncZlib = true;
     var zlib = require("zlib");
@@ -23102,9 +23199,9 @@ var require_parser_sync = __commonJS({
   }
 });
 
-// node_modules/pngjs/lib/packer-sync.js
+// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/packer-sync.js
 var require_packer_sync = __commonJS({
-  "node_modules/pngjs/lib/packer-sync.js"(exports2, module2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/packer-sync.js"(exports2, module2) {
     "use strict";
     var hasSyncZlib = true;
     var zlib = require("zlib");
@@ -23147,9 +23244,9 @@ var require_packer_sync = __commonJS({
   }
 });
 
-// node_modules/pngjs/lib/png-sync.js
+// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/png-sync.js
 var require_png_sync = __commonJS({
-  "node_modules/pngjs/lib/png-sync.js"(exports2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/png-sync.js"(exports2) {
     "use strict";
     var parse = require_parser_sync();
     var pack = require_packer_sync();
@@ -23162,9 +23259,9 @@ var require_png_sync = __commonJS({
   }
 });
 
-// node_modules/pngjs/lib/png.js
+// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/png.js
 var require_png = __commonJS({
-  "node_modules/pngjs/lib/png.js"(exports2) {
+  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/png.js"(exports2) {
     "use strict";
     var util = require("util");
     var Stream = require("stream");
@@ -23306,6 +23403,116 @@ var require_glyphs = __commonJS({
   }
 });
 
+// effort-font.json
+var require_effort_font = __commonJS({
+  "effort-font.json"(exports2, module2) {
+    module2.exports = { png: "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TiR19OtAejNbrl9qGnCbdvuqIh99i+Jd/XdQ6q2HN/6bXhXaYhu0uyK+Hb6R8gl3wdfCB/xvmtTRC6hp+3XifquI03ZP/ycC9Gv861dDlk68iE9e5Cl/RnxNfKlUXg4pmxdv/FfOctlwpmlTL+E1fi2QcEH8G7h+gaDxsm83bVNXL6Cuje+ueDfbDGUd2lQf+v3KP3mL48vgzc9F7ZKeFF+ocPV5sqHUM677QodeHNwar+1l5MFqR+sC+Ka4Hk4dp5dH2W42XC88azFmjcFqGKr6tK1j4Gq4vq9T4V2PZerqRfPFh0qL92MCJmACJmACJmACJmACJmACJmACJmACJmACJmACJmACJmACJlAPAe756MeS38YHshOpME73x+rpmVsdTgKMBb3sG+2vw9me920CJmACZQIcgPwCZxmK0yZgAiZgAtkT4PylH8Ms2yXZC7dAEzABEzABEzABEzCBniLAhLPnX+Ds98JUT30CFmsCJmACJmACJmACJmACJmACJmACJmACJmACJmACJmACJmACJmACJmACJmACJmACgQAPc3yU5PH4KiE7RZ8mcvhEE010VMpwaAKMmVegMB3+Hn4+vidj5AlCmwmYgAlUQoDj0As0NGPR2LIcg+6spOGKGqF/29LU6UVzf6N//i/YFbF3MyZgAiYwnAQ4vt/C/pfF9eM4L+Gn4HtznH+H0GYCJmACJmACJmACJmACQ0KAeeec7GiHcdjZDcxNs/ixPr/AOQ6fnjcxARMwARMwARMwARMwARMwARMwARMwARMwARMwARMwARMwARMwARMwARMwARPImwAPdUyPwiXwafHJ8Nt5WOPfhDYT6EOAsTI3GWPwZxkj7/YpdMIETMAEKiDAcWh2mpkKH8Nx6LEKmqy0Cfo3KQ3OUzT6Mn18sVIBbswETMAETGBYCHB814P0jWfRObY/NSyNeKcmYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAImYAL/3967wFs31fv/v0fILZdyKUoIJ1FURHpcShfS6apTpyiVdJNSiKhD94tTOSchp+OSopIoHCKXchyKdCFdXB6KKNHFJZX2//2Ze479n3s9az/Pfh577zXW7v19vT57jDnmXHN9xnuNNeeYY465tgQkIAEJSEACEpCABCQgAQlIQAISkIAEJCABCUhAAhKQgAQkIAEJSEACEpCABCQgAQlIQAISkIAEJCABCUhAAhKQgAQkIAEJSEACEpCABCQgAQlIQAISkIAEJCABCUhAAhKQgAQkIAEJSEACEpCABCQgAQlIQAISkIAEJCABCUhAAhKQgAQkIAEJSEACEpCABCQgAQlIQAISkIAEJCABCUhAAhKQgAQkIAEJSEACEpCABCQgAQlIQAISkIAEJCABCUhAAhKQgAQkIAEJSEACEpCABCQgAQlIQAISkIAEJCABCUhAAhKQgAQkIAEJSEACEpCABCQgAQlIQAISkIAEJCABCUhAAhKQgAQkIAEJSEACEpCABCQgAQlIQAISkIAEJCABCUhAAhKQgAQkIAEJSEACEpCABCQgAQlIQAISkIAEJCABCUhAAhKQgAQkIAEJSEACEpCABCQgAQlIQAISkIAEJCABCUhAAhKQgAQkIAEJSEACEpCABCQgAQlIQAISkIAEJCABCUhAAhKQgAQkIAEJSEACEpCABCQgAQlIQAISkIAEJCABCUhAAhKQgAQkIAEJSEACEpCABCQgAQlIQAISkIAEJCABCUhAAhKQgAQkIAEJSEACEpCABCQgAQlIQAISkIAEJCABCUhAAhKQgAQkIAEJSEACEpCABCQgAQlIQAISkIAEJCABCUhAAhKQgAQkIAEJSEACEpCABCQgAQlIQAISkIAEJCABCUhAAhKQgAQkIAEJSEACEpCABCQgAQlIQAIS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EpCABCQgAQlIQAISkIAEJCABCUhAAhKQgAQkIAEJSEACEpCABCQgAQlIQAISkIAEJCABCUhAAhKQgAQkIAEJSEACEpCABCQgAQlIQAISkIAEJCABCUhAAhKQgAQkIAEJSEACEpCABCQgAQlIQAISkIAEJCABCUhAAhKQgAQkIAEJSEACEpCABCQgAQlIQAISkIAEJCABCUhAAhKQgAQkIAEJSEACEpCABCQgAQlIQAISkIAEJCABCUhAAhKQgAQkIAEJSEACEpCABCQgAQlIQAISkIAEJCABCUhAAhKQgAQkIAEJSEACEpCABCQgAQlIQAISkIAEJCABCUhAAhKQgAQkIAEJSEACEpCABCQgAQlIQAISkIAEJCABCUhAAhKQgAQkIAEJSEACEpCABCQgAQlIQAISkIAEJCABCUhAAhKQgAQkIAEJSEACEpCABCQgAQlIQAISkIAEJCABCUhAAhKQgAQkIAEJSEACEpCABCQgAQlIQAISkIAEJCABCUhAAhKQgAQkIAEJSEACEpCABCQgAQlIQAISkIAEJCABCUhAAhKQgAQkIAEJSEACEpCABCQgAQlIQAISkIAEJCABCUhAAhKQgAQkIAEJSEACEpCABCQgAQlIQAISkIAEJCABCUhAAhKQgAQkIAEJSEACEpCABCQgAQlIQAISkIAEJCABCUhAAhKQgAQkIAEJSEACEpCABCQgAQlIQAISkIAEJCABCUhAAhKQgAQkIAEJSEACEpCABCQgAQlIQAISkIAEJCABCUhAAhKQgAQkIAEJSEACEpCABAZD4P8DlxPe0c2Dp4oAAAAASUVORK5CYII=", sizes: [24, 16], chars: "\u6301\u7EED\u4F7F\u7528\u989D\u5EA6\u6D88\u8017\u66F4\u5FEB\u2026 ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.-_", widths: [[23, 23, 23, 23, 23, 23, 23, 23, 23, 23, 16, 5, 16, 15, 17, 17, 14, 13, 17, 17, 6, 13, 15, 13, 20, 17, 18, 15, 18, 15, 15, 14, 17, 16, 23, 16, 15, 15, 13, 14, 13, 14, 13, 8, 14, 14, 6, 5, 12, 6, 20, 13, 13, 14, 14, 8, 12, 8, 13, 12, 18, 12, 12, 12, 15, 11, 14, 15, 15, 15, 15, 14, 15, 15, 6, 11, 13], [16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 13, 4, 10, 10, 11, 11, 9, 9, 12, 12, 4, 8, 10, 9, 14, 12, 12, 10, 12, 10, 10, 10, 11, 10, 15, 11, 10, 10, 9, 10, 9, 10, 9, 5, 9, 9, 4, 4, 8, 4, 14, 9, 9, 9, 9, 6, 8, 6, 9, 8, 12, 8, 8, 8, 10, 7, 9, 10, 10, 10, 10, 9, 10, 10, 4, 7, 9]] };
+  }
+});
+
+// stardust.js
+var require_stardust = __commonJS({
+  "stardust.js"(exports2, module2) {
+    var { PNG } = require_png();
+    var font = require_effort_font();
+    var sheet = PNG.sync.read(Buffer.from(font.png, "base64"));
+    var palettes = [
+      [1459161, 4478702, 7630335, 10256639, 11238655, 9853951, 8541175, 8677631],
+      [3610976, 4597873, 5650565, 6965917, 6899870, 5914247, 6441354, 6967439]
+    ].map((stops) => stops.map((v) => [v >> 16, v >> 8 & 255, v & 255]));
+    var clamp = (x) => Math.max(0, Math.min(1, x));
+    var white = [255, 255, 255];
+    function blend(im, x, y, color, a) {
+      if (a <= 0 || x < 0 || y < 0 || x >= im.width || y >= 60) return;
+      const i = 4 * (y * im.width + x);
+      for (let c = 0; c < 3; c++) im.data[i + c] = Math.round(im.data[i + c] * (1 - a) + a * color[c]);
+    }
+    function caption(im, label, center, cy, row, color, space) {
+      let indices = Array.from(label, (c) => font.chars.indexOf(c)).filter((i) => i >= 0);
+      const widths = font.widths[row], measure = () => indices.reduce((n, i) => n + widths[i], 0);
+      if (measure() > space) {
+        const dot = font.chars.indexOf("\u2026");
+        while (indices.length && measure() + widths[dot] > space) indices.pop();
+        indices.push(dot);
+      }
+      let x = Math.round(center - measure() / 2);
+      for (const i of indices) {
+        for (let y = 7; y < 45; y++) for (let j = 0; j < Math.min(48, widths[i] + 3); j++) {
+          const a = sheet.data[((row * 52 + y) * sheet.width + i * 48 + j) * 4 + 3];
+          if (a) blend(im, x + j, cy + y - 26, color, a / 255);
+        }
+        x += widths[i];
+      }
+    }
+    function disc(im, cx, r, color) {
+      for (let dx = -r; dx <= r; dx++) for (let y = 0; y < 60; y++)
+        blend(im, cx + dx, y, color, clamp(r + 0.5 - Math.hypot(dx, y - 29.5)));
+    }
+    function infinity(im, cx, size, color) {
+      const points = Array.from({ length: 100 }, (_, i) => [size * Math.sin(i * Math.PI / 50), 0.48 * size * Math.sin(i * Math.PI / 25)]);
+      for (let x = -size - 2; x <= size + 2; x++) for (let y = 20; y < 40; y++) {
+        let d = 100;
+        for (const [u, v] of points) d = Math.min(d, (u - x) ** 2 + (v - y + 29.5) ** 2);
+        blend(im, cx + x, y, color, clamp(size * 0.093 + 0.5 - Math.sqrt(d)));
+      }
+    }
+    function stars(im, left, right, persistent, time) {
+      const radius = 19, a = left + radius, b = right - radius, span = right - left;
+      const mask = (x, y) => clamp(radius + 0.5 - Math.hypot(Math.max(a - x, 0, x - b), y - 29.5));
+      const stops = palettes[+persistent];
+      for (let x = left; x <= right; x++) {
+        const p = (x - left) / span;
+        const u = clamp(p + 0.052 * Math.sin(1.25 * time) * Math.sin(Math.PI * p)) * (stops.length - 1);
+        const i = Math.min(stops.length - 2, Math.floor(u));
+        const rgb = stops[i].map((v, c) => Math.round(v + (stops[i + 1][c] - v) * (u - i)));
+        for (let y = 10; y < 50; y++) blend(im, x, y, rgb, mask(x, y));
+      }
+      for (let i = 0; i < Math.ceil(span / (persistent ? 10 : 17)); i++) {
+        const n = i + 1, speed = 16 + n * 37 % 57, radius2 = 0.8 + n * 13 % 11 * 0.13;
+        const travel = span + 54, offset = (n * 0.618034 * travel + time * speed) % travel;
+        const cx = left - 4 + offset, baseline = 16 + n * 7.37 % 27;
+        const opacity = 0.44 + 0.4 * (0.5 + 0.5 * Math.cos(time * 2.2 + n));
+        const length = speed * (persistent ? 0.46 : 0.36);
+        for (let x = Math.max(left, Math.floor(cx - length)); x <= Math.min(right, cx + 3); x++) {
+          const dx = cx - x, trail = clamp(dx / length);
+          const cy = baseline + 2.8 * Math.sin(1.45 * (time - Math.max(0, dx) / speed) + n);
+          for (let y = Math.floor(cy) - 3; y <= cy + 4; y++) {
+            const dy = y - cy, head = clamp(radius2 + 0.5 - Math.hypot(dx, dy));
+            const tail = dx > 0 ? 0.57 * (1 - trail) ** 1.7 * Math.exp(-dy * dy / (radius2 * radius2 + 0.4)) : 0;
+            blend(im, x, y, white, mask(x, y) * opacity * Math.max(head, tail));
+          }
+        }
+      }
+    }
+    function special(im, state, name, time) {
+      const w = im.width, persistent = state.effort === "persistent";
+      const title = persistent ? "\u6301\u7EED" : "Ultra", color = persistent ? [190, 149, 250] : [146, 79, 247];
+      const start = state.fast && w >= 148 ? 40 : 6, end = w - 29;
+      const separate = !persistent && w >= (state.fast ? 270 : 236) && (!state.levels?.length || state.levels.includes("persistent"));
+      const knob = end - (separate ? 52 : 0);
+      const left = Math.min(start + 158, Math.max(start + 72, knob - 78));
+      const room = left - start - 8;
+      if (knob - left >= 45) {
+        const subtitle = room >= 106;
+        caption(im, title, (left + start) / 2, subtitle ? 17 : 30, 0, color, room);
+        if (subtitle) caption(im, persistent ? "\u4F7F\u7528\u989D\u5EA6\u6D88\u8017\u66F4\u5FEB" : name, (left + start) / 2, 43, 1, [192, 192, 194], room);
+        stars(im, left, knob + 18, persistent, time);
+      } else {
+        caption(im, title, (start + knob - 24) / 2, 30, w - start < 115 ? 1 : 0, color, knob - start - 24);
+      }
+      if (!persistent) disc(im, knob, 25, [0, 133, 255]);
+      disc(im, knob, 22, white);
+      if (persistent) infinity(im, knob, 12, [85, 41, 155]);
+      if (separate) {
+        disc(im, end, 22, white);
+        infinity(im, end, 11, [113, 113, 115]);
+      }
+    }
+    var animated2 = (s) => s?.effort === "persistent" || s?.effort === "ultra";
+    module2.exports = { animated: animated2, special };
+  }
+});
+
 // status-render.js
 var require_status_render = __commonJS({
   "status-render.js"(exports2, module2) {
@@ -23335,7 +23542,7 @@ var require_status_render = __commonJS({
           for (let y = 0; y < 32; y++)
             for (let dx = 0; dx < 32; dx++) {
               const alpha = atlas.data[4 * ((Math.floor(i / 16) * 32 + y) * atlas.width + i % 16 * 32 + dx) + 3] / 255;
-              if (!alpha) continue;
+              if (!alpha || cursor + dx >= image.width) continue;
               const offset = 4 * ((y + 14) * image.width + cursor + dx);
               for (let c = 0; c < 3; c++)
                 image.data[offset + c] = Math.round(
@@ -23362,7 +23569,8 @@ var require_status_render = __commonJS({
         }
       }
     }
-    function render2(state, width = 740) {
+    var { animated: animated2, special } = require_stardust();
+    function render2(state, width = 740, time = 0) {
       width = Math.max(120, Math.min(2170, Math.round(width) || 740));
       const image = new PNG({ width, height: 60 });
       for (let i = 0; i < image.data.length; i += 4)
@@ -23393,8 +23601,31 @@ var require_status_render = __commonJS({
           [...name].reduce((n, c) => n + (font.widths[c] || 10), 0) + 12
         )
       );
-      const cut = Math.min(width - 66, 20 + nameWidth);
-      text(image, name, 20, white, cut - 22);
+      const nx = state?.fast ? 43 : 20;
+      if (state?.fast && (!animated2(state) || width >= 148)) {
+        const poly = [[8, 0], [15, 0], [12, 7], [19, 7], [7, 24], [9, 14], [2, 14]];
+        for (let y = 0; y < 24; y++) for (let x = 0; x < 20; x++) {
+          let count = 0;
+          for (const oy of [0.125, 0.375, 0.625, 0.875]) for (const ox of [0.125, 0.375, 0.625, 0.875]) {
+            const xx = x + ox, yy = y + oy;
+            let inside = false;
+            for (let i = 0, j = poly.length - 1; i < poly.length; j = i++) {
+              const [a, b] = poly[i], [c, d] = poly[j];
+              if (b > yy !== d > yy && xx < (c - a) * (yy - b) / (d - b) + a) inside = !inside;
+            }
+            if (inside) count++;
+          }
+          const k = 4 * ((18 + y) * width + 16 + x);
+          for (let c = 0; c < 3; c++) image.data[k + c] = Math.round(image.data[k + c] * (1 - count / 16) + white[c] * count / 16);
+        }
+      }
+      if (animated2(state)) {
+        special(image, state, name, time);
+        roundKey(image);
+        return PNG.sync.write(image, { colorType: 2, deflateLevel: 2 });
+      }
+      const cut = Math.min(width - 66, nx + nameWidth);
+      text(image, name, nx, white, cut - nx - 2);
       text(image, effort, cut, accent, 62);
       const start = cut + 91, end = width - 44;
       if (end > start + 45) {
@@ -23426,39 +23657,53 @@ var require_status_render = __commonJS({
 var { plugin: plugin2, logger: logger3 } = (init_dist(), __toCommonJS(dist_exports));
 var { read } = require_status_source();
 var { render } = require_status_render();
+var { animated } = require_stardust();
 var keys = /* @__PURE__ */ new Map();
+var cached = null;
+var nextRead = 0;
+var frameStart = 0;
+var clock = () => require("node:perf_hooks").performance.now();
 var timer;
 var busy = false;
 var last = "";
 var failed = false;
 var id = (sn, key) => sn + ":" + key.uid;
-var url = (s, w) => "data:image/png;base64," + render(s, w).toString("base64");
+var url = (s, w, t) => "data:image/png;base64," + render(s, w, t).toString("base64");
 async function update() {
-  if (busy) return;
+  if (busy || !keys.size) return;
   busy = true;
   try {
-    let state = null;
-    try {
-      state = await read();
-      failed = false;
-    } catch (e) {
-      if (!failed)
-        logger3.warn("Codex status unavailable: " + (e.code || e.name));
-      failed = true;
+    if (clock() >= nextRead) {
+      nextRead = clock() + 900;
+      let state2 = null;
+      try {
+        state2 = await read();
+        failed = false;
+      } catch (e) {
+        if (!failed)
+          logger3.warn("Codex status unavailable: " + (e.code || e.name));
+        failed = true;
+      }
+      if (cached?.effort !== state2?.effort) frameStart = clock();
+      cached = state2;
     }
+    const state = cached;
     const sig = JSON.stringify(state);
+    const motion = animated(state);
+    const time = (clock() - frameStart) / 1e3;
     if (last !== sig) {
       logger3.info(
-        "Desktop record: " + (state ? state.model + " " + state.effort : "unavailable")
+        "Desktop record: " + (state ? state.model + " " + state.effort + " fast=" + state.fast : "unavailable")
       );
       last = sig;
     }
     for (const [k, item] of keys) {
       const { sn, key } = item;
-      if (item.sig === sig && !item.retry) continue;
+      if (item.sig === sig && !item.retry && (!motion || key.cid.endsWith(".effort"))) continue;
+      if (keys.get(k) !== item || item.failed && clock() < item.backoff) continue;
       try {
         if (key.cid === "local.codex.power.rail") {
-          await plugin2.directDraw(sn, key, url(state, 740), false, 715);
+          await plugin2.directDraw(sn, key, url(state, 740, time), false, 715);
         } else if (key.cid === "local.codex.power.effort" && key.cfg?.keyType === "slider") {
           if (state?.index >= 0)
             await plugin2.setSlider(
@@ -23473,12 +23718,12 @@ async function update() {
             sn,
             key,
             "base64",
-            url(state, Number(key.width) || 740)
+            url(state, Number(key.width) || 740, time)
           );
           if (result === false || result?.error || result?.status === "error")
             throw Error("draw failed");
         }
-        if (!item.sig) logger3.info("Status frame submitted " + key.cid);
+        if (!item.sig) logger3.info("Status frame submitted " + key.cid + " width=" + key.width);
         item.sig = sig;
         item.retry = Math.max(0, item.retry - 1);
         item.failed = false;
@@ -23486,6 +23731,7 @@ async function update() {
         if (!item.failed)
           logger3.warn("Display unavailable " + key.cid + " " + e.name);
         item.failed = true;
+        item.backoff = clock() + 1e3;
       }
     }
   } finally {
@@ -23494,12 +23740,14 @@ async function update() {
 }
 function register(sn, key) {
   keys.set(id(sn, key), { sn, key, retry: key.cid.endsWith(".rail") ? 4 : 2 });
-  if (!timer) timer = setInterval(update, 1e3);
+  if (!timer) timer = setInterval(update, 84);
 }
 function stop() {
   clearInterval(timer);
   timer = void 0;
   keys.clear();
+  nextRead = 0;
+  cached = null;
 }
 plugin2.on("plugin.alive", ({ serialNumber: sn, keys: list }) => {
   for (const key of list) register(sn, key);
@@ -23507,6 +23755,7 @@ plugin2.on("plugin.alive", ({ serialNumber: sn, keys: list }) => {
 });
 plugin2.on("plugin.data", ({ serialNumber: sn, data }) => {
   if (data?.key) {
+    nextRead = 0;
     register(sn, data.key);
     update();
   }

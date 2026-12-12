@@ -18,5 +18,6 @@ jobs:
           zip -qr ../local.codex.power.flexplugin manifest.json backend resources ui
           cd ..
           node --check local.codex.power.plugin/backend/plugin.cjs
-          echo "2a65b3354ebea5a5a394c77c75100047375124d8a48b6b121b152185b353e584  local.codex.power.plugin/backend/plugin.cjs" | sha256sum -c -
-          gh release upload v2.0.2 local.codex.power.flexplugin --clobber
+          echo "a68c0d75791e3864d8e2bf673b9a5e98c8d6ca15e0a407471a1eb2d2a3e49dfa  local.codex.power.plugin/backend/plugin.cjs" | sha256sum -c -
+          unzip -tq local.codex.power.flexplugin
+          gh release create v2.2.0 local.codex.power.flexplugin --target "$GITHUB_SHA" --title "v2.2.0 · Ultra 与持续模式" --notes "Ultra 和持续模式新增独立配色、星点拖尾和 ∞ 标识，支持快速模式闪电。保留原按键和宽度。macOS 用户下载下方 .flexplugin 文件，在 FlexDesigner 中更新。"
