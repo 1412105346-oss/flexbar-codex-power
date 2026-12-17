@@ -33,6 +33,6 @@
 解压后先在 FlexDesigner 中安装四个 .flexplugin，再通过「文件 → 导入页面」导入 GPT-Panel.flexpage，保存并上传。整套功能需要 macOS 14.2 或更新版本与支持语音的 Codex 桌面界面。原有五键用户请先另存布局。
 
 - [额度](https://github.com/1412105346-oss/flexbar-codex-quota)与本仓库的模型档位按键用于查看本机状态。
-- [GPT 工作状态](https://github.com/1412105346-oss/flexbar-codex-activity)可查看步骤，多任务轻点切换。
-- 灰色麦克风按下、松开各发一次 ⌘⇧D，蓝色上箭头发送一次 Enter。请先核对桌面快捷键及输入焦点。
-- [GPT 语音助手](https://github.com/1412105346-oss/flexbar-codex-voice)在当前对话开启语音，再点云球挂断。
+- [GPT 工作状态 1.2.0](https://github.com/1412105346-oss/flexbar-codex-activity)支持轻点置前并循环切换最多五个对话。自动轮播仅刷新小屏。
+- [GPT 语音助手 1.2.0](https://github.com/1412105346-oss/flexbar-codex-voice)支持连续语音，也负责同页默认麦克风和发送键的跨窗口操作。
+- 已有七键面板时，更新以上两个插件即可。请先在空白文本窗口测试权限和默认快捷键。详见[完整说明](GPT-Panel.txt)。
