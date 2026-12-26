@@ -42,9 +42,9 @@ var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__ge
 ));
 var __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);
 
-// ../voicefinish.yj7PZtOF/src/node_modules/logform/format.js
+// node_modules/logform/format.js
 var require_format = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/logform/format.js"(exports2, module2) {
+  "node_modules/logform/format.js"(exports2, module2) {
     "use strict";
     var InvalidFormatError = class _InvalidFormatError extends Error {
       constructor(formatFn) {
@@ -71,9 +71,9 @@ Found: ${formatFn.toString().split("\n")[0]}
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/styles.js
+// node_modules/logform/node_modules/@colors/colors/lib/styles.js
 var require_styles = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/styles.js"(exports2, module2) {
+  "node_modules/logform/node_modules/@colors/colors/lib/styles.js"(exports2, module2) {
     var styles = {};
     module2["exports"] = styles;
     var codes = {
@@ -138,9 +138,9 @@ var require_styles = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/system/has-flag.js
+// node_modules/logform/node_modules/@colors/colors/lib/system/has-flag.js
 var require_has_flag = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/system/has-flag.js"(exports2, module2) {
+  "node_modules/logform/node_modules/@colors/colors/lib/system/has-flag.js"(exports2, module2) {
     "use strict";
     module2.exports = function(flag, argv) {
       argv = argv || process.argv || [];
@@ -152,9 +152,9 @@ var require_has_flag = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/system/supports-colors.js
+// node_modules/logform/node_modules/@colors/colors/lib/system/supports-colors.js
 var require_supports_colors = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/system/supports-colors.js"(exports2, module2) {
+  "node_modules/logform/node_modules/@colors/colors/lib/system/supports-colors.js"(exports2, module2) {
     "use strict";
     var os = require("os");
     var hasFlag = require_has_flag();
@@ -248,9 +248,9 @@ var require_supports_colors = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/custom/trap.js
+// node_modules/logform/node_modules/@colors/colors/lib/custom/trap.js
 var require_trap = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/custom/trap.js"(exports2, module2) {
+  "node_modules/logform/node_modules/@colors/colors/lib/custom/trap.js"(exports2, module2) {
     module2["exports"] = function runTheTrap(text, options) {
       var result = "";
       text = text || "Run the trap, drop the bass";
@@ -317,9 +317,9 @@ var require_trap = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/custom/zalgo.js
+// node_modules/logform/node_modules/@colors/colors/lib/custom/zalgo.js
 var require_zalgo = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/custom/zalgo.js"(exports2, module2) {
+  "node_modules/logform/node_modules/@colors/colors/lib/custom/zalgo.js"(exports2, module2) {
     module2["exports"] = function zalgo(text, options) {
       text = text || "   he is here   ";
       var soul = {
@@ -504,9 +504,9 @@ var require_zalgo = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/maps/america.js
+// node_modules/logform/node_modules/@colors/colors/lib/maps/america.js
 var require_america = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/maps/america.js"(exports2, module2) {
+  "node_modules/logform/node_modules/@colors/colors/lib/maps/america.js"(exports2, module2) {
     module2["exports"] = function(colors) {
       return function(letter, i, exploded) {
         if (letter === " ") return letter;
@@ -523,9 +523,9 @@ var require_america = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/maps/zebra.js
+// node_modules/logform/node_modules/@colors/colors/lib/maps/zebra.js
 var require_zebra = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/maps/zebra.js"(exports2, module2) {
+  "node_modules/logform/node_modules/@colors/colors/lib/maps/zebra.js"(exports2, module2) {
     module2["exports"] = function(colors) {
       return function(letter, i, exploded) {
         return i % 2 === 0 ? letter : colors.inverse(letter);
@@ -534,9 +534,9 @@ var require_zebra = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/maps/rainbow.js
+// node_modules/logform/node_modules/@colors/colors/lib/maps/rainbow.js
 var require_rainbow = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/maps/rainbow.js"(exports2, module2) {
+  "node_modules/logform/node_modules/@colors/colors/lib/maps/rainbow.js"(exports2, module2) {
     module2["exports"] = function(colors) {
       var rainbowColors = ["red", "yellow", "green", "blue", "magenta"];
       return function(letter, i, exploded) {
@@ -550,9 +550,9 @@ var require_rainbow = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/maps/random.js
+// node_modules/logform/node_modules/@colors/colors/lib/maps/random.js
 var require_random = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/maps/random.js"(exports2, module2) {
+  "node_modules/logform/node_modules/@colors/colors/lib/maps/random.js"(exports2, module2) {
     module2["exports"] = function(colors) {
       var available = [
         "underline",
@@ -580,9 +580,9 @@ var require_random = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/colors.js
+// node_modules/logform/node_modules/@colors/colors/lib/colors.js
 var require_colors = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/lib/colors.js"(exports2, module2) {
+  "node_modules/logform/node_modules/@colors/colors/lib/colors.js"(exports2, module2) {
     var colors = {};
     module2["exports"] = colors;
     colors.themes = {};
@@ -724,17 +724,17 @@ var require_colors = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/safe.js
+// node_modules/logform/node_modules/@colors/colors/safe.js
 var require_safe = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/logform/node_modules/@colors/colors/safe.js"(exports2, module2) {
+  "node_modules/logform/node_modules/@colors/colors/safe.js"(exports2, module2) {
     var colors = require_colors();
     module2["exports"] = colors;
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/triple-beam/config/cli.js
+// node_modules/triple-beam/config/cli.js
 var require_cli = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/triple-beam/config/cli.js"(exports2) {
+  "node_modules/triple-beam/config/cli.js"(exports2) {
     "use strict";
     exports2.levels = {
       error: 0,
@@ -763,9 +763,9 @@ var require_cli = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/triple-beam/config/npm.js
+// node_modules/triple-beam/config/npm.js
 var require_npm = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/triple-beam/config/npm.js"(exports2) {
+  "node_modules/triple-beam/config/npm.js"(exports2) {
     "use strict";
     exports2.levels = {
       error: 0,
@@ -788,9 +788,9 @@ var require_npm = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/triple-beam/config/syslog.js
+// node_modules/triple-beam/config/syslog.js
 var require_syslog = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/triple-beam/config/syslog.js"(exports2) {
+  "node_modules/triple-beam/config/syslog.js"(exports2) {
     "use strict";
     exports2.levels = {
       emerg: 0,
@@ -815,9 +815,9 @@ var require_syslog = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/triple-beam/config/index.js
+// node_modules/triple-beam/config/index.js
 var require_config = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/triple-beam/config/index.js"(exports2) {
+  "node_modules/triple-beam/config/index.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "cli", {
       value: require_cli()
@@ -831,9 +831,9 @@ var require_config = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/triple-beam/index.js
+// node_modules/triple-beam/index.js
 var require_triple_beam = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/triple-beam/index.js"(exports2) {
+  "node_modules/triple-beam/index.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "LEVEL", {
       value: /* @__PURE__ */ Symbol.for("level")
@@ -850,9 +850,9 @@ var require_triple_beam = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/logform/colorize.js
+// node_modules/logform/colorize.js
 var require_colorize = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/logform/colorize.js"(exports2, module2) {
+  "node_modules/logform/colorize.js"(exports2, module2) {
     "use strict";
     var colors = require_safe();
     var { LEVEL, MESSAGE } = require_triple_beam();
@@ -927,9 +927,9 @@ var require_colorize = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/logform/levels.js
+// node_modules/logform/levels.js
 var require_levels = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/logform/levels.js"(exports2, module2) {
+  "node_modules/logform/levels.js"(exports2, module2) {
     "use strict";
     var { Colorizer } = require_colorize();
     module2.exports = (config) => {
@@ -939,9 +939,9 @@ var require_levels = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/logform/align.js
+// node_modules/logform/align.js
 var require_align = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/logform/align.js"(exports2, module2) {
+  "node_modules/logform/align.js"(exports2, module2) {
     "use strict";
     var format = require_format();
     module2.exports = format((info) => {
@@ -951,9 +951,9 @@ var require_align = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/logform/errors.js
+// node_modules/logform/errors.js
 var require_errors = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/logform/errors.js"(exports2, module2) {
+  "node_modules/logform/errors.js"(exports2, module2) {
     "use strict";
     var format = require_format();
     var { LEVEL, MESSAGE } = require_triple_beam();
@@ -981,9 +981,9 @@ var require_errors = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/logform/pad-levels.js
+// node_modules/logform/pad-levels.js
 var require_pad_levels = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/logform/pad-levels.js"(exports2, module2) {
+  "node_modules/logform/pad-levels.js"(exports2, module2) {
     "use strict";
     var { configs, LEVEL, MESSAGE } = require_triple_beam();
     var Padder = class _Padder {
@@ -1052,9 +1052,9 @@ var require_pad_levels = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/logform/cli.js
+// node_modules/logform/cli.js
 var require_cli2 = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/logform/cli.js"(exports2, module2) {
+  "node_modules/logform/cli.js"(exports2, module2) {
     "use strict";
     var { Colorizer } = require_colorize();
     var { Padder } = require_pad_levels();
@@ -1089,9 +1089,9 @@ var require_cli2 = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/logform/combine.js
+// node_modules/logform/combine.js
 var require_combine = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/logform/combine.js"(exports2, module2) {
+  "node_modules/logform/combine.js"(exports2, module2) {
     "use strict";
     var format = require_format();
     function cascade(formats) {
@@ -1129,9 +1129,9 @@ var require_combine = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/safe-stable-stringify/index.js
+// node_modules/safe-stable-stringify/index.js
 var require_safe_stable_stringify = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/safe-stable-stringify/index.js"(exports2, module2) {
+  "node_modules/safe-stable-stringify/index.js"(exports2, module2) {
     "use strict";
     var { hasOwnProperty } = Object.prototype;
     var stringify = configure();
@@ -1725,9 +1725,9 @@ ${originalIndentation}`;
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/logform/json.js
+// node_modules/logform/json.js
 var require_json = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/logform/json.js"(exports2, module2) {
+  "node_modules/logform/json.js"(exports2, module2) {
     "use strict";
     var format = require_format();
     var { MESSAGE } = require_triple_beam();
@@ -1745,9 +1745,9 @@ var require_json = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/logform/label.js
+// node_modules/logform/label.js
 var require_label = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/logform/label.js"(exports2, module2) {
+  "node_modules/logform/label.js"(exports2, module2) {
     "use strict";
     var format = require_format();
     module2.exports = format((info, opts) => {
@@ -1761,9 +1761,9 @@ var require_label = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/logform/logstash.js
+// node_modules/logform/logstash.js
 var require_logstash = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/logform/logstash.js"(exports2, module2) {
+  "node_modules/logform/logstash.js"(exports2, module2) {
     "use strict";
     var format = require_format();
     var { MESSAGE } = require_triple_beam();
@@ -1785,9 +1785,9 @@ var require_logstash = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/logform/metadata.js
+// node_modules/logform/metadata.js
 var require_metadata = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/logform/metadata.js"(exports2, module2) {
+  "node_modules/logform/metadata.js"(exports2, module2) {
     "use strict";
     var format = require_format();
     function fillExcept(info, fillExceptKeys, metadataKey) {
@@ -1838,9 +1838,9 @@ var require_metadata = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/ms/index.js
+// node_modules/ms/index.js
 var require_ms = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/ms/index.js"(exports2, module2) {
+  "node_modules/ms/index.js"(exports2, module2) {
     var s = 1e3;
     var m = s * 60;
     var h = m * 60;
@@ -1954,9 +1954,9 @@ var require_ms = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/logform/ms.js
+// node_modules/logform/ms.js
 var require_ms2 = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/logform/ms.js"(exports2, module2) {
+  "node_modules/logform/ms.js"(exports2, module2) {
     "use strict";
     var format = require_format();
     var ms = require_ms();
@@ -1970,9 +1970,9 @@ var require_ms2 = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/logform/pretty-print.js
+// node_modules/logform/pretty-print.js
 var require_pretty_print = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/logform/pretty-print.js"(exports2, module2) {
+  "node_modules/logform/pretty-print.js"(exports2, module2) {
     "use strict";
     var inspect = require("util").inspect;
     var format = require_format();
@@ -1988,9 +1988,9 @@ var require_pretty_print = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/logform/printf.js
+// node_modules/logform/printf.js
 var require_printf = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/logform/printf.js"(exports2, module2) {
+  "node_modules/logform/printf.js"(exports2, module2) {
     "use strict";
     var { MESSAGE } = require_triple_beam();
     var Printf = class {
@@ -2007,9 +2007,9 @@ var require_printf = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/logform/simple.js
+// node_modules/logform/simple.js
 var require_simple = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/logform/simple.js"(exports2, module2) {
+  "node_modules/logform/simple.js"(exports2, module2) {
     "use strict";
     var format = require_format();
     var { MESSAGE } = require_triple_beam();
@@ -2031,9 +2031,9 @@ var require_simple = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/logform/splat.js
+// node_modules/logform/splat.js
 var require_splat = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/logform/splat.js"(exports2, module2) {
+  "node_modules/logform/splat.js"(exports2, module2) {
     "use strict";
     var util = require("util");
     var { SPLAT } = require_triple_beam();
@@ -2105,9 +2105,9 @@ var require_splat = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/fecha/lib/fecha.umd.js
+// node_modules/fecha/lib/fecha.umd.js
 var require_fecha_umd = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/fecha/lib/fecha.umd.js"(exports2, module2) {
+  "node_modules/fecha/lib/fecha.umd.js"(exports2, module2) {
     (function(global2, factory) {
       typeof exports2 === "object" && typeof module2 !== "undefined" ? factory(exports2) : typeof define === "function" && define.amd ? define(["exports"], factory) : factory(global2.fecha = {});
     })(exports2, (function(exports3) {
@@ -2519,9 +2519,9 @@ var require_fecha_umd = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/logform/timestamp.js
+// node_modules/logform/timestamp.js
 var require_timestamp = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/logform/timestamp.js"(exports2, module2) {
+  "node_modules/logform/timestamp.js"(exports2, module2) {
     "use strict";
     var fecha = require_fecha_umd();
     var format = require_format();
@@ -2540,9 +2540,9 @@ var require_timestamp = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/logform/uncolorize.js
+// node_modules/logform/uncolorize.js
 var require_uncolorize = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/logform/uncolorize.js"(exports2, module2) {
+  "node_modules/logform/uncolorize.js"(exports2, module2) {
     "use strict";
     var colors = require_safe();
     var format = require_format();
@@ -2562,9 +2562,9 @@ var require_uncolorize = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/logform/index.js
+// node_modules/logform/index.js
 var require_logform = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/logform/index.js"(exports2) {
+  "node_modules/logform/index.js"(exports2) {
     "use strict";
     var format = exports2.format = require_format();
     exports2.levels = require_levels();
@@ -2630,9 +2630,9 @@ var require_logform = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/common.js
+// node_modules/winston/lib/winston/common.js
 var require_common = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/common.js"(exports2) {
+  "node_modules/winston/lib/winston/common.js"(exports2) {
     "use strict";
     var { format } = require("util");
     exports2.warn = {
@@ -2667,9 +2667,9 @@ var require_common = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/winston/package.json
+// node_modules/winston/package.json
 var require_package = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/winston/package.json"(exports2, module2) {
+  "node_modules/winston/package.json"(exports2, module2) {
     module2.exports = {
       name: "winston",
       description: "A logger for just about everything.",
@@ -2747,23 +2747,23 @@ var require_package = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/util-deprecate/node.js
+// node_modules/util-deprecate/node.js
 var require_node = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/util-deprecate/node.js"(exports2, module2) {
+  "node_modules/util-deprecate/node.js"(exports2, module2) {
     module2.exports = require("util").deprecate;
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/internal/streams/stream.js
+// node_modules/readable-stream/lib/internal/streams/stream.js
 var require_stream = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/internal/streams/stream.js"(exports2, module2) {
+  "node_modules/readable-stream/lib/internal/streams/stream.js"(exports2, module2) {
     module2.exports = require("stream");
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/internal/streams/destroy.js
+// node_modules/readable-stream/lib/internal/streams/destroy.js
 var require_destroy = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/internal/streams/destroy.js"(exports2, module2) {
+  "node_modules/readable-stream/lib/internal/streams/destroy.js"(exports2, module2) {
     "use strict";
     function destroy(err, cb) {
       var _this = this;
@@ -2850,9 +2850,9 @@ var require_destroy = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/readable-stream/errors.js
+// node_modules/readable-stream/errors.js
 var require_errors2 = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/readable-stream/errors.js"(exports2, module2) {
+  "node_modules/readable-stream/errors.js"(exports2, module2) {
     "use strict";
     var codes = {};
     function createErrorType(code, message, Base) {
@@ -2950,9 +2950,9 @@ var require_errors2 = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/internal/streams/state.js
+// node_modules/readable-stream/lib/internal/streams/state.js
 var require_state = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/internal/streams/state.js"(exports2, module2) {
+  "node_modules/readable-stream/lib/internal/streams/state.js"(exports2, module2) {
     "use strict";
     var ERR_INVALID_OPT_VALUE = require_errors2().codes.ERR_INVALID_OPT_VALUE;
     function highWaterMarkFrom(options, isDuplex, duplexKey) {
@@ -2975,9 +2975,9 @@ var require_state = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/inherits/inherits_browser.js
+// node_modules/inherits/inherits_browser.js
 var require_inherits_browser = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/inherits/inherits_browser.js"(exports2, module2) {
+  "node_modules/inherits/inherits_browser.js"(exports2, module2) {
     if (typeof Object.create === "function") {
       module2.exports = function inherits(ctor, superCtor) {
         if (superCtor) {
@@ -3007,9 +3007,9 @@ var require_inherits_browser = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/inherits/inherits.js
+// node_modules/inherits/inherits.js
 var require_inherits = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/inherits/inherits.js"(exports2, module2) {
+  "node_modules/inherits/inherits.js"(exports2, module2) {
     try {
       util = require("util");
       if (typeof util.inherits !== "function") throw "";
@@ -3021,9 +3021,9 @@ var require_inherits = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/internal/streams/buffer_list.js
+// node_modules/readable-stream/lib/internal/streams/buffer_list.js
 var require_buffer_list = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/internal/streams/buffer_list.js"(exports2, module2) {
+  "node_modules/readable-stream/lib/internal/streams/buffer_list.js"(exports2, module2) {
     "use strict";
     function ownKeys(object, enumerableOnly) {
       var keys2 = Object.keys(object);
@@ -3263,9 +3263,9 @@ var require_buffer_list = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/safe-buffer/index.js
+// node_modules/safe-buffer/index.js
 var require_safe_buffer = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/safe-buffer/index.js"(exports2, module2) {
+  "node_modules/safe-buffer/index.js"(exports2, module2) {
     var buffer = require("buffer");
     var Buffer2 = buffer.Buffer;
     function copyProps(src, dst) {
@@ -3321,9 +3321,9 @@ var require_safe_buffer = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/string_decoder/lib/string_decoder.js
+// node_modules/string_decoder/lib/string_decoder.js
 var require_string_decoder = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/string_decoder/lib/string_decoder.js"(exports2) {
+  "node_modules/string_decoder/lib/string_decoder.js"(exports2) {
     "use strict";
     var Buffer2 = require_safe_buffer().Buffer;
     var isEncoding = Buffer2.isEncoding || function(encoding) {
@@ -3559,9 +3559,9 @@ var require_string_decoder = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/internal/streams/end-of-stream.js
+// node_modules/readable-stream/lib/internal/streams/end-of-stream.js
 var require_end_of_stream = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/internal/streams/end-of-stream.js"(exports2, module2) {
+  "node_modules/readable-stream/lib/internal/streams/end-of-stream.js"(exports2, module2) {
     "use strict";
     var ERR_STREAM_PREMATURE_CLOSE = require_errors2().codes.ERR_STREAM_PREMATURE_CLOSE;
     function once(callback) {
@@ -3648,9 +3648,9 @@ var require_end_of_stream = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/internal/streams/async_iterator.js
+// node_modules/readable-stream/lib/internal/streams/async_iterator.js
 var require_async_iterator = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/internal/streams/async_iterator.js"(exports2, module2) {
+  "node_modules/readable-stream/lib/internal/streams/async_iterator.js"(exports2, module2) {
     "use strict";
     var _Object$setPrototypeO;
     function _defineProperty(obj, key, value) {
@@ -3831,9 +3831,9 @@ var require_async_iterator = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/internal/streams/from.js
+// node_modules/readable-stream/lib/internal/streams/from.js
 var require_from = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/internal/streams/from.js"(exports2, module2) {
+  "node_modules/readable-stream/lib/internal/streams/from.js"(exports2, module2) {
     "use strict";
     function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) {
       try {
@@ -3952,9 +3952,9 @@ var require_from = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/_stream_readable.js
+// node_modules/readable-stream/lib/_stream_readable.js
 var require_stream_readable = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/_stream_readable.js"(exports2, module2) {
+  "node_modules/readable-stream/lib/_stream_readable.js"(exports2, module2) {
     "use strict";
     module2.exports = Readable;
     var Duplex;
@@ -4685,9 +4685,9 @@ var require_stream_readable = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/_stream_duplex.js
+// node_modules/readable-stream/lib/_stream_duplex.js
 var require_stream_duplex = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/_stream_duplex.js"(exports2, module2) {
+  "node_modules/readable-stream/lib/_stream_duplex.js"(exports2, module2) {
     "use strict";
     var objectKeys = Object.keys || function(obj) {
       var keys3 = [];
@@ -4778,9 +4778,9 @@ var require_stream_duplex = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/_stream_writable.js
+// node_modules/readable-stream/lib/_stream_writable.js
 var require_stream_writable = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/_stream_writable.js"(exports2, module2) {
+  "node_modules/readable-stream/lib/_stream_writable.js"(exports2, module2) {
     "use strict";
     module2.exports = Writable;
     function CorkedRequest(state) {
@@ -5249,9 +5249,9 @@ var require_stream_writable = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/winston-transport/modern.js
+// node_modules/winston-transport/modern.js
 var require_modern = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/winston-transport/modern.js"(exports2, module2) {
+  "node_modules/winston-transport/modern.js"(exports2, module2) {
     "use strict";
     var util = require("util");
     var Writable = require_stream_writable();
@@ -5361,9 +5361,9 @@ var require_modern = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/winston-transport/legacy.js
+// node_modules/winston-transport/legacy.js
 var require_legacy = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/winston-transport/legacy.js"(exports2, module2) {
+  "node_modules/winston-transport/legacy.js"(exports2, module2) {
     "use strict";
     var util = require("util");
     var { LEVEL } = require_triple_beam();
@@ -5427,18 +5427,18 @@ var require_legacy = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/winston-transport/index.js
+// node_modules/winston-transport/index.js
 var require_winston_transport = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/winston-transport/index.js"(exports2, module2) {
+  "node_modules/winston-transport/index.js"(exports2, module2) {
     "use strict";
     module2.exports = require_modern();
     module2.exports.LegacyTransportStream = require_legacy();
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/transports/console.js
+// node_modules/winston/lib/winston/transports/console.js
 var require_console = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/transports/console.js"(exports2, module2) {
+  "node_modules/winston/lib/winston/transports/console.js"(exports2, module2) {
     "use strict";
     var os = require("os");
     var { LEVEL, MESSAGE } = require_triple_beam();
@@ -5525,9 +5525,9 @@ var require_console = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/async/internal/isArrayLike.js
+// node_modules/async/internal/isArrayLike.js
 var require_isArrayLike = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/async/internal/isArrayLike.js"(exports2, module2) {
+  "node_modules/async/internal/isArrayLike.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -5540,9 +5540,9 @@ var require_isArrayLike = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/async/internal/initialParams.js
+// node_modules/async/internal/initialParams.js
 var require_initialParams = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/async/internal/initialParams.js"(exports2, module2) {
+  "node_modules/async/internal/initialParams.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -5557,9 +5557,9 @@ var require_initialParams = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/async/internal/setImmediate.js
+// node_modules/async/internal/setImmediate.js
 var require_setImmediate = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/async/internal/setImmediate.js"(exports2) {
+  "node_modules/async/internal/setImmediate.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -5589,9 +5589,9 @@ var require_setImmediate = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/async/asyncify.js
+// node_modules/async/asyncify.js
 var require_asyncify = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/async/asyncify.js"(exports2, module2) {
+  "node_modules/async/asyncify.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -5647,9 +5647,9 @@ var require_asyncify = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/async/internal/wrapAsync.js
+// node_modules/async/internal/wrapAsync.js
 var require_wrapAsync = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/async/internal/wrapAsync.js"(exports2) {
+  "node_modules/async/internal/wrapAsync.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -5680,9 +5680,9 @@ var require_wrapAsync = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/async/internal/awaitify.js
+// node_modules/async/internal/awaitify.js
 var require_awaitify = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/async/internal/awaitify.js"(exports2, module2) {
+  "node_modules/async/internal/awaitify.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -5709,9 +5709,9 @@ var require_awaitify = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/async/internal/parallel.js
+// node_modules/async/internal/parallel.js
 var require_parallel = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/async/internal/parallel.js"(exports2, module2) {
+  "node_modules/async/internal/parallel.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -5741,9 +5741,9 @@ var require_parallel = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/async/internal/once.js
+// node_modules/async/internal/once.js
 var require_once = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/async/internal/once.js"(exports2, module2) {
+  "node_modules/async/internal/once.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -5763,9 +5763,9 @@ var require_once = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/async/internal/getIterator.js
+// node_modules/async/internal/getIterator.js
 var require_getIterator = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/async/internal/getIterator.js"(exports2, module2) {
+  "node_modules/async/internal/getIterator.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -5777,9 +5777,9 @@ var require_getIterator = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/async/internal/iterator.js
+// node_modules/async/internal/iterator.js
 var require_iterator = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/async/internal/iterator.js"(exports2, module2) {
+  "node_modules/async/internal/iterator.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -5831,9 +5831,9 @@ var require_iterator = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/async/internal/onlyOnce.js
+// node_modules/async/internal/onlyOnce.js
 var require_onlyOnce = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/async/internal/onlyOnce.js"(exports2, module2) {
+  "node_modules/async/internal/onlyOnce.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -5851,9 +5851,9 @@ var require_onlyOnce = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/async/internal/breakLoop.js
+// node_modules/async/internal/breakLoop.js
 var require_breakLoop = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/async/internal/breakLoop.js"(exports2, module2) {
+  "node_modules/async/internal/breakLoop.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -5864,9 +5864,9 @@ var require_breakLoop = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/async/internal/asyncEachOfLimit.js
+// node_modules/async/internal/asyncEachOfLimit.js
 var require_asyncEachOfLimit = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/async/internal/asyncEachOfLimit.js"(exports2, module2) {
+  "node_modules/async/internal/asyncEachOfLimit.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -5929,9 +5929,9 @@ var require_asyncEachOfLimit = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/async/internal/eachOfLimit.js
+// node_modules/async/internal/eachOfLimit.js
 var require_eachOfLimit = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/async/internal/eachOfLimit.js"(exports2, module2) {
+  "node_modules/async/internal/eachOfLimit.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -6009,9 +6009,9 @@ var require_eachOfLimit = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/async/eachOfLimit.js
+// node_modules/async/eachOfLimit.js
 var require_eachOfLimit2 = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/async/eachOfLimit.js"(exports2, module2) {
+  "node_modules/async/eachOfLimit.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -6033,9 +6033,9 @@ var require_eachOfLimit2 = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/async/eachOfSeries.js
+// node_modules/async/eachOfSeries.js
 var require_eachOfSeries = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/async/eachOfSeries.js"(exports2, module2) {
+  "node_modules/async/eachOfSeries.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -6055,9 +6055,9 @@ var require_eachOfSeries = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/async/series.js
+// node_modules/async/series.js
 var require_series = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/async/series.js"(exports2, module2) {
+  "node_modules/async/series.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -6077,9 +6077,9 @@ var require_series = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/_stream_transform.js
+// node_modules/readable-stream/lib/_stream_transform.js
 var require_stream_transform = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/_stream_transform.js"(exports2, module2) {
+  "node_modules/readable-stream/lib/_stream_transform.js"(exports2, module2) {
     "use strict";
     module2.exports = Transform;
     var _require$codes = require_errors2().codes;
@@ -6178,9 +6178,9 @@ var require_stream_transform = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/_stream_passthrough.js
+// node_modules/readable-stream/lib/_stream_passthrough.js
 var require_stream_passthrough = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/_stream_passthrough.js"(exports2, module2) {
+  "node_modules/readable-stream/lib/_stream_passthrough.js"(exports2, module2) {
     "use strict";
     module2.exports = PassThrough;
     var Transform = require_stream_transform();
@@ -6195,9 +6195,9 @@ var require_stream_passthrough = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/internal/streams/pipeline.js
+// node_modules/readable-stream/lib/internal/streams/pipeline.js
 var require_pipeline = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/readable-stream/lib/internal/streams/pipeline.js"(exports2, module2) {
+  "node_modules/readable-stream/lib/internal/streams/pipeline.js"(exports2, module2) {
     "use strict";
     var eos;
     function once(callback) {
@@ -6280,9 +6280,9 @@ var require_pipeline = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/readable-stream/readable.js
+// node_modules/readable-stream/readable.js
 var require_readable = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/readable-stream/readable.js"(exports2, module2) {
+  "node_modules/readable-stream/readable.js"(exports2, module2) {
     var Stream = require("stream");
     if (process.env.READABLE_STREAM === "disable" && Stream) {
       module2.exports = Stream.Readable;
@@ -6302,9 +6302,9 @@ var require_readable = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/@dabh/diagnostics/diagnostics.js
+// node_modules/@dabh/diagnostics/diagnostics.js
 var require_diagnostics = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/@dabh/diagnostics/diagnostics.js"(exports2, module2) {
+  "node_modules/@dabh/diagnostics/diagnostics.js"(exports2, module2) {
     var adapters = [];
     var modifiers = [];
     var logger4 = function devnull() {
@@ -6396,9 +6396,9 @@ var require_diagnostics = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/@dabh/diagnostics/node/production.js
+// node_modules/@dabh/diagnostics/node/production.js
 var require_production = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/@dabh/diagnostics/node/production.js"(exports2, module2) {
+  "node_modules/@dabh/diagnostics/node/production.js"(exports2, module2) {
     var create = require_diagnostics();
     var diagnostics = create(function prod(namespace, options) {
       options = options || {};
@@ -6412,9 +6412,9 @@ var require_production = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/@so-ric/colorspace/dist/index.cjs.js
+// node_modules/@so-ric/colorspace/dist/index.cjs.js
 var require_index_cjs = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/@so-ric/colorspace/dist/index.cjs.js"(exports2, module2) {
+  "node_modules/@so-ric/colorspace/dist/index.cjs.js"(exports2, module2) {
     "use strict";
     var cssKeywords = {
       aliceblue: [240, 248, 255],
@@ -7995,9 +7995,9 @@ var require_index_cjs = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/kuler/index.js
+// node_modules/kuler/index.js
 var require_kuler = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/kuler/index.js"(exports2, module2) {
+  "node_modules/kuler/index.js"(exports2, module2) {
     "use strict";
     function Kuler(text, color) {
       if (color) return new Kuler(text).style(color);
@@ -8038,9 +8038,9 @@ var require_kuler = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/@dabh/diagnostics/modifiers/namespace-ansi.js
+// node_modules/@dabh/diagnostics/modifiers/namespace-ansi.js
 var require_namespace_ansi = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/@dabh/diagnostics/modifiers/namespace-ansi.js"(exports2, module2) {
+  "node_modules/@dabh/diagnostics/modifiers/namespace-ansi.js"(exports2, module2) {
     var colorspace = require_index_cjs();
     var kuler = require_kuler();
     module2.exports = function ansiModifier(args, options) {
@@ -8052,9 +8052,9 @@ var require_namespace_ansi = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/enabled/index.js
+// node_modules/enabled/index.js
 var require_enabled = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/enabled/index.js"(exports2, module2) {
+  "node_modules/enabled/index.js"(exports2, module2) {
     "use strict";
     module2.exports = function enabled(name, variable) {
       if (!variable) return false;
@@ -8076,9 +8076,9 @@ var require_enabled = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/@dabh/diagnostics/adapters/index.js
+// node_modules/@dabh/diagnostics/adapters/index.js
 var require_adapters = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/@dabh/diagnostics/adapters/index.js"(exports2, module2) {
+  "node_modules/@dabh/diagnostics/adapters/index.js"(exports2, module2) {
     var enabled = require_enabled();
     module2.exports = function create(fn) {
       return function adapter(namespace) {
@@ -8092,9 +8092,9 @@ var require_adapters = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/@dabh/diagnostics/adapters/process.env.js
+// node_modules/@dabh/diagnostics/adapters/process.env.js
 var require_process_env = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/@dabh/diagnostics/adapters/process.env.js"(exports2, module2) {
+  "node_modules/@dabh/diagnostics/adapters/process.env.js"(exports2, module2) {
     var adapter = require_adapters();
     module2.exports = adapter(function processenv() {
       return process.env.DEBUG || process.env.DIAGNOSTICS;
@@ -8102,9 +8102,9 @@ var require_process_env = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/@dabh/diagnostics/logger/console.js
+// node_modules/@dabh/diagnostics/logger/console.js
 var require_console2 = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/@dabh/diagnostics/logger/console.js"(exports2, module2) {
+  "node_modules/@dabh/diagnostics/logger/console.js"(exports2, module2) {
     module2.exports = function(meta, messages) {
       try {
         Function.prototype.apply.call(console.log, console, messages);
@@ -8114,9 +8114,9 @@ var require_console2 = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/@dabh/diagnostics/node/development.js
+// node_modules/@dabh/diagnostics/node/development.js
 var require_development = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/@dabh/diagnostics/node/development.js"(exports2, module2) {
+  "node_modules/@dabh/diagnostics/node/development.js"(exports2, module2) {
     var create = require_diagnostics();
     var tty = require("tty").isatty(1);
     var diagnostics = create(function dev(namespace, options) {
@@ -8137,9 +8137,9 @@ var require_development = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/@dabh/diagnostics/node/index.js
+// node_modules/@dabh/diagnostics/node/index.js
 var require_node2 = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/@dabh/diagnostics/node/index.js"(exports2, module2) {
+  "node_modules/@dabh/diagnostics/node/index.js"(exports2, module2) {
     if (process.env.NODE_ENV === "production") {
       module2.exports = require_production();
     } else {
@@ -8148,9 +8148,9 @@ var require_node2 = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/tail-file.js
+// node_modules/winston/lib/winston/tail-file.js
 var require_tail_file = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/tail-file.js"(exports2, module2) {
+  "node_modules/winston/lib/winston/tail-file.js"(exports2, module2) {
     "use strict";
     var fs3 = require("fs");
     var { StringDecoder } = require("string_decoder");
@@ -8243,9 +8243,9 @@ var require_tail_file = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/transports/file.js
+// node_modules/winston/lib/winston/transports/file.js
 var require_file = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/transports/file.js"(exports2, module2) {
+  "node_modules/winston/lib/winston/transports/file.js"(exports2, module2) {
     "use strict";
     var fs3 = require("fs");
     var path = require("path");
@@ -8859,9 +8859,9 @@ var require_file = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/transports/http.js
+// node_modules/winston/lib/winston/transports/http.js
 var require_http = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/transports/http.js"(exports2, module2) {
+  "node_modules/winston/lib/winston/transports/http.js"(exports2, module2) {
     "use strict";
     var http = require("http");
     var https = require("https");
@@ -9077,9 +9077,9 @@ var require_http = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/is-stream/index.js
+// node_modules/is-stream/index.js
 var require_is_stream = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/is-stream/index.js"(exports2, module2) {
+  "node_modules/is-stream/index.js"(exports2, module2) {
     "use strict";
     var isStream = (stream) => stream !== null && typeof stream === "object" && typeof stream.pipe === "function";
     isStream.writable = (stream) => isStream(stream) && stream.writable !== false && typeof stream._write === "function" && typeof stream._writableState === "object";
@@ -9090,9 +9090,9 @@ var require_is_stream = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/transports/stream.js
+// node_modules/winston/lib/winston/transports/stream.js
 var require_stream2 = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/transports/stream.js"(exports2, module2) {
+  "node_modules/winston/lib/winston/transports/stream.js"(exports2, module2) {
     "use strict";
     var isStream = require_is_stream();
     var { MESSAGE } = require_triple_beam();
@@ -9139,9 +9139,9 @@ var require_stream2 = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/transports/index.js
+// node_modules/winston/lib/winston/transports/index.js
 var require_transports = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/transports/index.js"(exports2) {
+  "node_modules/winston/lib/winston/transports/index.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "Console", {
       configurable: true,
@@ -9174,9 +9174,9 @@ var require_transports = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/config/index.js
+// node_modules/winston/lib/winston/config/index.js
 var require_config2 = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/config/index.js"(exports2) {
+  "node_modules/winston/lib/winston/config/index.js"(exports2) {
     "use strict";
     var logform = require_logform();
     var { configs } = require_triple_beam();
@@ -9187,9 +9187,9 @@ var require_config2 = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/async/eachOf.js
+// node_modules/async/eachOf.js
 var require_eachOf = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/async/eachOf.js"(exports2, module2) {
+  "node_modules/async/eachOf.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -9244,9 +9244,9 @@ var require_eachOf = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/async/internal/withoutIndex.js
+// node_modules/async/internal/withoutIndex.js
 var require_withoutIndex = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/async/internal/withoutIndex.js"(exports2, module2) {
+  "node_modules/async/internal/withoutIndex.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -9259,9 +9259,9 @@ var require_withoutIndex = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/async/forEach.js
+// node_modules/async/forEach.js
 var require_forEach = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/async/forEach.js"(exports2, module2) {
+  "node_modules/async/forEach.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", {
       value: true
@@ -9285,9 +9285,9 @@ var require_forEach = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/fn.name/index.js
+// node_modules/fn.name/index.js
 var require_fn = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/fn.name/index.js"(exports2, module2) {
+  "node_modules/fn.name/index.js"(exports2, module2) {
     "use strict";
     var toString = Object.prototype.toString;
     module2.exports = function name(fn) {
@@ -9308,9 +9308,9 @@ var require_fn = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/one-time/index.js
+// node_modules/one-time/index.js
 var require_one_time = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/one-time/index.js"(exports2, module2) {
+  "node_modules/one-time/index.js"(exports2, module2) {
     "use strict";
     var name = require_fn();
     module2.exports = function one(fn) {
@@ -9328,9 +9328,9 @@ var require_one_time = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/stack-trace/lib/stack-trace.js
+// node_modules/stack-trace/lib/stack-trace.js
 var require_stack_trace = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/stack-trace/lib/stack-trace.js"(exports2) {
+  "node_modules/stack-trace/lib/stack-trace.js"(exports2) {
     exports2.get = function(belowFn) {
       var oldLimit = Error.stackTraceLimit;
       Error.stackTraceLimit = Infinity;
@@ -9451,9 +9451,9 @@ var require_stack_trace = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/exception-stream.js
+// node_modules/winston/lib/winston/exception-stream.js
 var require_exception_stream = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/exception-stream.js"(exports2, module2) {
+  "node_modules/winston/lib/winston/exception-stream.js"(exports2, module2) {
     "use strict";
     var { Writable } = require_readable();
     module2.exports = class ExceptionStream extends Writable {
@@ -9491,9 +9491,9 @@ var require_exception_stream = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/exception-handler.js
+// node_modules/winston/lib/winston/exception-handler.js
 var require_exception_handler = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/exception-handler.js"(exports2, module2) {
+  "node_modules/winston/lib/winston/exception-handler.js"(exports2, module2) {
     "use strict";
     var os = require("os");
     var asyncForEach = require_forEach();
@@ -9689,9 +9689,9 @@ var require_exception_handler = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/rejection-stream.js
+// node_modules/winston/lib/winston/rejection-stream.js
 var require_rejection_stream = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/rejection-stream.js"(exports2, module2) {
+  "node_modules/winston/lib/winston/rejection-stream.js"(exports2, module2) {
     "use strict";
     var { Writable } = require_readable();
     module2.exports = class RejectionStream extends Writable {
@@ -9729,9 +9729,9 @@ var require_rejection_stream = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/rejection-handler.js
+// node_modules/winston/lib/winston/rejection-handler.js
 var require_rejection_handler = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/rejection-handler.js"(exports2, module2) {
+  "node_modules/winston/lib/winston/rejection-handler.js"(exports2, module2) {
     "use strict";
     var os = require("os");
     var asyncForEach = require_forEach();
@@ -9933,9 +9933,9 @@ var require_rejection_handler = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/profiler.js
+// node_modules/winston/lib/winston/profiler.js
 var require_profiler = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/profiler.js"(exports2, module2) {
+  "node_modules/winston/lib/winston/profiler.js"(exports2, module2) {
     "use strict";
     var Profiler = class {
       /**
@@ -9975,9 +9975,9 @@ var require_profiler = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/logger.js
+// node_modules/winston/lib/winston/logger.js
 var require_logger = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/logger.js"(exports2, module2) {
+  "node_modules/winston/lib/winston/logger.js"(exports2, module2) {
     "use strict";
     var { Stream, Transform } = require_readable();
     var asyncForEach = require_forEach();
@@ -10513,9 +10513,9 @@ var require_logger = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/create-logger.js
+// node_modules/winston/lib/winston/create-logger.js
 var require_create_logger = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/create-logger.js"(exports2, module2) {
+  "node_modules/winston/lib/winston/create-logger.js"(exports2, module2) {
     "use strict";
     var { LEVEL } = require_triple_beam();
     var config = require_config2();
@@ -10569,9 +10569,9 @@ var require_create_logger = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/container.js
+// node_modules/winston/lib/winston/container.js
 var require_container = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston/container.js"(exports2, module2) {
+  "node_modules/winston/lib/winston/container.js"(exports2, module2) {
     "use strict";
     var createLogger = require_create_logger();
     module2.exports = class Container {
@@ -10665,9 +10665,9 @@ var require_container = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston.js
+// node_modules/winston/lib/winston.js
 var require_winston = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/winston/lib/winston.js"(exports2) {
+  "node_modules/winston/lib/winston.js"(exports2) {
     "use strict";
     var logform = require_logform();
     var { warn } = require_common();
@@ -10752,9 +10752,9 @@ var require_winston = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/object-hash/index.js
+// node_modules/object-hash/index.js
 var require_object_hash = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/object-hash/index.js"(exports2, module2) {
+  "node_modules/object-hash/index.js"(exports2, module2) {
     "use strict";
     var crypto = require("crypto");
     exports2 = module2.exports = objectHash;
@@ -11130,9 +11130,9 @@ var require_object_hash = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/moment/moment.js
+// node_modules/moment/moment.js
 var require_moment = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/moment/moment.js"(exports2, module2) {
+  "node_modules/moment/moment.js"(exports2, module2) {
     (function(global2, factory) {
       typeof exports2 === "object" && typeof module2 !== "undefined" ? module2.exports = factory() : typeof define === "function" && define.amd ? define(factory) : global2.moment = factory();
     })(exports2, (function() {
@@ -15298,9 +15298,9 @@ var require_moment = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/file-stream-rotator/FileStreamRotator.js
+// node_modules/file-stream-rotator/FileStreamRotator.js
 var require_FileStreamRotator = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/file-stream-rotator/FileStreamRotator.js"(exports2, module2) {
+  "node_modules/file-stream-rotator/FileStreamRotator.js"(exports2, module2) {
     "use strict";
     var fs3 = require("fs");
     var path = require("path");
@@ -15749,9 +15749,9 @@ var require_FileStreamRotator = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/winston-daily-rotate-file/daily-rotate-file.js
+// node_modules/winston-daily-rotate-file/daily-rotate-file.js
 var require_daily_rotate_file = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/winston-daily-rotate-file/daily-rotate-file.js"(exports2, module2) {
+  "node_modules/winston-daily-rotate-file/daily-rotate-file.js"(exports2, module2) {
     var fs3 = require("fs");
     var os = require("os");
     var path = require("path");
@@ -16050,9 +16050,9 @@ var require_daily_rotate_file = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/winston-daily-rotate-file/index.js
+// node_modules/winston-daily-rotate-file/index.js
 var require_winston_daily_rotate_file = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/winston-daily-rotate-file/index.js"(exports2, module2) {
+  "node_modules/winston-daily-rotate-file/index.js"(exports2, module2) {
     var winston2 = require_winston();
     var DailyRotateFile2 = require_daily_rotate_file();
     winston2.transports.DailyRotateFile = DailyRotateFile2;
@@ -16060,7 +16060,7 @@ var require_winston_daily_rotate_file = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/@eniac/flexdesigner/dist/logger.js
+// node_modules/@eniac/flexdesigner/dist/logger.js
 function safeStringify(obj, space = 2) {
   const seen = /* @__PURE__ */ new WeakSet();
   return JSON.stringify(obj, function(key, value) {
@@ -16169,7 +16169,7 @@ function createMainLogger() {
 }
 var import_winston, import_winston_daily_rotate_file, import_fs, import_url, cachedLogger, logDir, logger_default;
 var init_logger = __esm({
-  "../voicefinish.yj7PZtOF/src/node_modules/@eniac/flexdesigner/dist/logger.js"() {
+  "node_modules/@eniac/flexdesigner/dist/logger.js"() {
     import_winston = __toESM(require_winston());
     import_winston_daily_rotate_file = __toESM(require_winston_daily_rotate_file());
     import_fs = __toESM(require("fs"));
@@ -16192,9 +16192,9 @@ var init_logger = __esm({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/ws/lib/constants.js
+// node_modules/ws/lib/constants.js
 var require_constants = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/ws/lib/constants.js"(exports2, module2) {
+  "node_modules/ws/lib/constants.js"(exports2, module2) {
     "use strict";
     var BINARY_TYPES = ["nodebuffer", "arraybuffer", "fragments"];
     var hasBlob = typeof Blob !== "undefined";
@@ -16215,9 +16215,9 @@ var require_constants = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/ws/lib/buffer-util.js
+// node_modules/ws/lib/buffer-util.js
 var require_buffer_util = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/ws/lib/buffer-util.js"(exports2, module2) {
+  "node_modules/ws/lib/buffer-util.js"(exports2, module2) {
     "use strict";
     var { websocketMask, websocketUnmask } = require("http");
     var {
@@ -16303,9 +16303,9 @@ var require_buffer_util = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/ws/lib/limiter.js
+// node_modules/ws/lib/limiter.js
 var require_limiter = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/ws/lib/limiter.js"(exports2, module2) {
+  "node_modules/ws/lib/limiter.js"(exports2, module2) {
     "use strict";
     var kDone = /* @__PURE__ */ Symbol("kDone");
     var kRun = /* @__PURE__ */ Symbol("kRun");
@@ -16353,9 +16353,9 @@ var require_limiter = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/ws/lib/permessage-deflate.js
+// node_modules/ws/lib/permessage-deflate.js
 var require_permessage_deflate = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/ws/lib/permessage-deflate.js"(exports2, module2) {
+  "node_modules/ws/lib/permessage-deflate.js"(exports2, module2) {
     "use strict";
     var zlib = require("zlib");
     var bufferUtil = require_buffer_util();
@@ -16735,9 +16735,9 @@ var require_permessage_deflate = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/ws/lib/validation.js
+// node_modules/ws/lib/validation.js
 var require_validation = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/ws/lib/validation.js"(exports2, module2) {
+  "node_modules/ws/lib/validation.js"(exports2, module2) {
     "use strict";
     var { isUtf8 } = require("buffer");
     var { hasBlob } = require_constants();
@@ -16936,9 +16936,9 @@ var require_validation = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/ws/lib/receiver.js
+// node_modules/ws/lib/receiver.js
 var require_receiver = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/ws/lib/receiver.js"(exports2, module2) {
+  "node_modules/ws/lib/receiver.js"(exports2, module2) {
     "use strict";
     var { Writable } = require("stream");
     var PerMessageDeflate2 = require_permessage_deflate();
@@ -17570,9 +17570,9 @@ var require_receiver = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/ws/lib/sender.js
+// node_modules/ws/lib/sender.js
 var require_sender = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/ws/lib/sender.js"(exports2, module2) {
+  "node_modules/ws/lib/sender.js"(exports2, module2) {
     "use strict";
     var { Duplex } = require("stream");
     var { randomFillSync: randomFillSync2 } = require("crypto");
@@ -18066,9 +18066,9 @@ var require_sender = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/ws/lib/event-target.js
+// node_modules/ws/lib/event-target.js
 var require_event_target = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/ws/lib/event-target.js"(exports2, module2) {
+  "node_modules/ws/lib/event-target.js"(exports2, module2) {
     "use strict";
     var { kForOnEventAttribute, kListener } = require_constants();
     var kCode = /* @__PURE__ */ Symbol("kCode");
@@ -18295,9 +18295,9 @@ var require_event_target = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/ws/lib/extension.js
+// node_modules/ws/lib/extension.js
 var require_extension = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/ws/lib/extension.js"(exports2, module2) {
+  "node_modules/ws/lib/extension.js"(exports2, module2) {
     "use strict";
     var { tokenChars } = require_validation();
     function push(dest, name, elem) {
@@ -18448,9 +18448,9 @@ var require_extension = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/ws/lib/websocket.js
+// node_modules/ws/lib/websocket.js
 var require_websocket = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/ws/lib/websocket.js"(exports2, module2) {
+  "node_modules/ws/lib/websocket.js"(exports2, module2) {
     "use strict";
     var EventEmitter = require("events");
     var https = require("https");
@@ -19390,9 +19390,9 @@ var require_websocket = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/ws/lib/stream.js
+// node_modules/ws/lib/stream.js
 var require_stream3 = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/ws/lib/stream.js"(exports2, module2) {
+  "node_modules/ws/lib/stream.js"(exports2, module2) {
     "use strict";
     var WebSocket2 = require_websocket();
     var { Duplex } = require("stream");
@@ -19488,9 +19488,9 @@ var require_stream3 = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/ws/lib/subprotocol.js
+// node_modules/ws/lib/subprotocol.js
 var require_subprotocol = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/ws/lib/subprotocol.js"(exports2, module2) {
+  "node_modules/ws/lib/subprotocol.js"(exports2, module2) {
     "use strict";
     var { tokenChars } = require_validation();
     function parse(header) {
@@ -19533,9 +19533,9 @@ var require_subprotocol = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/ws/lib/websocket-server.js
+// node_modules/ws/lib/websocket-server.js
 var require_websocket_server = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/ws/lib/websocket-server.js"(exports2, module2) {
+  "node_modules/ws/lib/websocket-server.js"(exports2, module2) {
     "use strict";
     var EventEmitter = require("events");
     var http = require("http");
@@ -19937,10 +19937,10 @@ var require_websocket_server = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/ws/wrapper.mjs
+// node_modules/ws/wrapper.mjs
 var import_stream, import_extension, import_permessage_deflate, import_receiver, import_sender, import_subprotocol, import_websocket, import_websocket_server, wrapper_default;
 var init_wrapper = __esm({
-  "../voicefinish.yj7PZtOF/src/node_modules/ws/wrapper.mjs"() {
+  "node_modules/ws/wrapper.mjs"() {
     import_stream = __toESM(require_stream3(), 1);
     import_extension = __toESM(require_extension(), 1);
     import_permessage_deflate = __toESM(require_permessage_deflate(), 1);
@@ -19953,13 +19953,13 @@ var init_wrapper = __esm({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/uuid/dist/esm/stringify.js
+// node_modules/uuid/dist/esm/stringify.js
 function unsafeStringify(arr, offset = 0) {
   return (byteToHex[arr[offset + 0]] + byteToHex[arr[offset + 1]] + byteToHex[arr[offset + 2]] + byteToHex[arr[offset + 3]] + "-" + byteToHex[arr[offset + 4]] + byteToHex[arr[offset + 5]] + "-" + byteToHex[arr[offset + 6]] + byteToHex[arr[offset + 7]] + "-" + byteToHex[arr[offset + 8]] + byteToHex[arr[offset + 9]] + "-" + byteToHex[arr[offset + 10]] + byteToHex[arr[offset + 11]] + byteToHex[arr[offset + 12]] + byteToHex[arr[offset + 13]] + byteToHex[arr[offset + 14]] + byteToHex[arr[offset + 15]]).toLowerCase();
 }
 var byteToHex;
 var init_stringify = __esm({
-  "../voicefinish.yj7PZtOF/src/node_modules/uuid/dist/esm/stringify.js"() {
+  "node_modules/uuid/dist/esm/stringify.js"() {
     byteToHex = [];
     for (let i = 0; i < 256; ++i) {
       byteToHex.push((i + 256).toString(16).slice(1));
@@ -19967,7 +19967,7 @@ var init_stringify = __esm({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/uuid/dist/esm/rng.js
+// node_modules/uuid/dist/esm/rng.js
 function rng() {
   if (poolPtr > rnds8Pool.length - 16) {
     (0, import_crypto.randomFillSync)(rnds8Pool);
@@ -19977,23 +19977,23 @@ function rng() {
 }
 var import_crypto, rnds8Pool, poolPtr;
 var init_rng = __esm({
-  "../voicefinish.yj7PZtOF/src/node_modules/uuid/dist/esm/rng.js"() {
+  "node_modules/uuid/dist/esm/rng.js"() {
     import_crypto = require("crypto");
     rnds8Pool = new Uint8Array(256);
     poolPtr = rnds8Pool.length;
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/uuid/dist/esm/native.js
+// node_modules/uuid/dist/esm/native.js
 var import_crypto2, native_default;
 var init_native = __esm({
-  "../voicefinish.yj7PZtOF/src/node_modules/uuid/dist/esm/native.js"() {
+  "node_modules/uuid/dist/esm/native.js"() {
     import_crypto2 = require("crypto");
     native_default = { randomUUID: import_crypto2.randomUUID };
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/uuid/dist/esm/v4.js
+// node_modules/uuid/dist/esm/v4.js
 function v4(options, buf, offset) {
   if (native_default.randomUUID && !buf && !options) {
     return native_default.randomUUID();
@@ -20019,7 +20019,7 @@ function v4(options, buf, offset) {
 }
 var v4_default;
 var init_v4 = __esm({
-  "../voicefinish.yj7PZtOF/src/node_modules/uuid/dist/esm/v4.js"() {
+  "node_modules/uuid/dist/esm/v4.js"() {
     init_native();
     init_rng();
     init_stringify();
@@ -20027,17 +20027,17 @@ var init_v4 = __esm({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/uuid/dist/esm/index.js
+// node_modules/uuid/dist/esm/index.js
 var init_esm = __esm({
-  "../voicefinish.yj7PZtOF/src/node_modules/uuid/dist/esm/index.js"() {
+  "node_modules/uuid/dist/esm/index.js"() {
     init_v4();
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/@eniac/flexdesigner/dist/transport.js
+// node_modules/@eniac/flexdesigner/dist/transport.js
 var __awaiter, logger, PluginTransport, transport_default;
 var init_transport = __esm({
-  "../voicefinish.yj7PZtOF/src/node_modules/@eniac/flexdesigner/dist/transport.js"() {
+  "node_modules/@eniac/flexdesigner/dist/transport.js"() {
     init_wrapper();
     init_logger();
     init_esm();
@@ -20229,9 +20229,9 @@ var init_transport = __esm({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/minimist/index.js
+// node_modules/minimist/index.js
 var require_minimist = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/minimist/index.js"(exports2, module2) {
+  "node_modules/minimist/index.js"(exports2, module2) {
     "use strict";
     function hasKey(obj, keys2) {
       var o = obj;
@@ -20451,10 +20451,10 @@ var require_minimist = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/@eniac/flexdesigner/dist/plugin_client.js
+// node_modules/@eniac/flexdesigner/dist/plugin_client.js
 var import_minimist, logger2, uiLogger, DynamicKey, Plugin, plugin, plugin_client_default;
 var init_plugin_client = __esm({
-  "../voicefinish.yj7PZtOF/src/node_modules/@eniac/flexdesigner/dist/plugin_client.js"() {
+  "node_modules/@eniac/flexdesigner/dist/plugin_client.js"() {
     init_logger();
     init_transport();
     import_minimist = __toESM(require_minimist());
@@ -21145,7 +21145,7 @@ var init_plugin_client = __esm({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/@eniac/flexdesigner/dist/index.js
+// node_modules/@eniac/flexdesigner/dist/index.js
 var dist_exports = {};
 __export(dist_exports, {
   logger: () => logger_default,
@@ -21155,7 +21155,7 @@ __export(dist_exports, {
 });
 var import_url2, resourcesPath, pluginPath;
 var init_dist = __esm({
-  "../voicefinish.yj7PZtOF/src/node_modules/@eniac/flexdesigner/dist/index.js"() {
+  "node_modules/@eniac/flexdesigner/dist/index.js"() {
     init_plugin_client();
     init_logger();
     import_url2 = require("url");
@@ -21309,9 +21309,9 @@ ORDER BY recency_at_ms DESC, updated_at_ms DESC, id DESC LIMIT 1`;
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/chunkstream.js
+// node_modules/pngjs/lib/chunkstream.js
 var require_chunkstream = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/chunkstream.js"(exports2, module2) {
+  "node_modules/pngjs/lib/chunkstream.js"(exports2, module2) {
     "use strict";
     var util = require("util");
     var Stream = require("stream");
@@ -21447,9 +21447,9 @@ var require_chunkstream = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/interlace.js
+// node_modules/pngjs/lib/interlace.js
 var require_interlace = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/interlace.js"(exports2) {
+  "node_modules/pngjs/lib/interlace.js"(exports2) {
     "use strict";
     var imagePasses = [
       {
@@ -21530,9 +21530,9 @@ var require_interlace = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/paeth-predictor.js
+// node_modules/pngjs/lib/paeth-predictor.js
 var require_paeth_predictor = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/paeth-predictor.js"(exports2, module2) {
+  "node_modules/pngjs/lib/paeth-predictor.js"(exports2, module2) {
     "use strict";
     module2.exports = function paethPredictor(left, above, upLeft) {
       let paeth = left + above - upLeft;
@@ -21550,9 +21550,9 @@ var require_paeth_predictor = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/filter-parse.js
+// node_modules/pngjs/lib/filter-parse.js
 var require_filter_parse = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/filter-parse.js"(exports2, module2) {
+  "node_modules/pngjs/lib/filter-parse.js"(exports2, module2) {
     "use strict";
     var interlaceUtils = require_interlace();
     var paethPredictor = require_paeth_predictor();
@@ -21691,9 +21691,9 @@ var require_filter_parse = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/filter-parse-async.js
+// node_modules/pngjs/lib/filter-parse-async.js
 var require_filter_parse_async = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/filter-parse-async.js"(exports2, module2) {
+  "node_modules/pngjs/lib/filter-parse-async.js"(exports2, module2) {
     "use strict";
     var util = require("util");
     var ChunkStream = require_chunkstream();
@@ -21717,9 +21717,9 @@ var require_filter_parse_async = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/constants.js
+// node_modules/pngjs/lib/constants.js
 var require_constants2 = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/constants.js"(exports2, module2) {
+  "node_modules/pngjs/lib/constants.js"(exports2, module2) {
     "use strict";
     module2.exports = {
       PNG_SIGNATURE: [137, 80, 78, 71, 13, 10, 26, 10],
@@ -21752,9 +21752,9 @@ var require_constants2 = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/crc.js
+// node_modules/pngjs/lib/crc.js
 var require_crc = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/crc.js"(exports2, module2) {
+  "node_modules/pngjs/lib/crc.js"(exports2, module2) {
     "use strict";
     var crcTable = [];
     (function() {
@@ -21792,9 +21792,9 @@ var require_crc = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/parser.js
+// node_modules/pngjs/lib/parser.js
 var require_parser = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/parser.js"(exports2, module2) {
+  "node_modules/pngjs/lib/parser.js"(exports2, module2) {
     "use strict";
     var constants = require_constants2();
     var CrcCalculator = require_crc();
@@ -22013,9 +22013,9 @@ var require_parser = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/bitmapper.js
+// node_modules/pngjs/lib/bitmapper.js
 var require_bitmapper = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/bitmapper.js"(exports2) {
+  "node_modules/pngjs/lib/bitmapper.js"(exports2) {
     "use strict";
     var interlaceUtils = require_interlace();
     var pixelBppMapper = [
@@ -22261,9 +22261,9 @@ var require_bitmapper = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/format-normaliser.js
+// node_modules/pngjs/lib/format-normaliser.js
 var require_format_normaliser = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/format-normaliser.js"(exports2, module2) {
+  "node_modules/pngjs/lib/format-normaliser.js"(exports2, module2) {
     "use strict";
     function dePalette(indata, outdata, width, height, palette) {
       let pxPos = 0;
@@ -22342,9 +22342,9 @@ var require_format_normaliser = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/parser-async.js
+// node_modules/pngjs/lib/parser-async.js
 var require_parser_async = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/parser-async.js"(exports2, module2) {
+  "node_modules/pngjs/lib/parser-async.js"(exports2, module2) {
     "use strict";
     var util = require("util");
     var zlib = require("zlib");
@@ -22472,9 +22472,9 @@ var require_parser_async = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/bitpacker.js
+// node_modules/pngjs/lib/bitpacker.js
 var require_bitpacker = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/bitpacker.js"(exports2, module2) {
+  "node_modules/pngjs/lib/bitpacker.js"(exports2, module2) {
     "use strict";
     var constants = require_constants2();
     module2.exports = function(dataIn, width, height, options) {
@@ -22622,9 +22622,9 @@ var require_bitpacker = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/filter-pack.js
+// node_modules/pngjs/lib/filter-pack.js
 var require_filter_pack = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/filter-pack.js"(exports2, module2) {
+  "node_modules/pngjs/lib/filter-pack.js"(exports2, module2) {
     "use strict";
     var paethPredictor = require_paeth_predictor();
     function filterNone(pxData, pxPos, byteWidth, rawData, rawPos) {
@@ -22764,9 +22764,9 @@ var require_filter_pack = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/packer.js
+// node_modules/pngjs/lib/packer.js
 var require_packer = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/packer.js"(exports2, module2) {
+  "node_modules/pngjs/lib/packer.js"(exports2, module2) {
     "use strict";
     var constants = require_constants2();
     var CrcStream = require_crc();
@@ -22864,9 +22864,9 @@ var require_packer = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/packer-async.js
+// node_modules/pngjs/lib/packer-async.js
 var require_packer_async = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/packer-async.js"(exports2, module2) {
+  "node_modules/pngjs/lib/packer-async.js"(exports2, module2) {
     "use strict";
     var util = require("util");
     var Stream = require("stream");
@@ -22906,9 +22906,9 @@ var require_packer_async = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/sync-inflate.js
+// node_modules/pngjs/lib/sync-inflate.js
 var require_sync_inflate = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/sync-inflate.js"(exports2, module2) {
+  "node_modules/pngjs/lib/sync-inflate.js"(exports2, module2) {
     "use strict";
     var assert = require("assert").ok;
     var zlib = require("zlib");
@@ -23043,9 +23043,9 @@ var require_sync_inflate = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/sync-reader.js
+// node_modules/pngjs/lib/sync-reader.js
 var require_sync_reader = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/sync-reader.js"(exports2, module2) {
+  "node_modules/pngjs/lib/sync-reader.js"(exports2, module2) {
     "use strict";
     var SyncReader = module2.exports = function(buffer) {
       this._buffer = buffer;
@@ -23081,9 +23081,9 @@ var require_sync_reader = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/filter-parse-sync.js
+// node_modules/pngjs/lib/filter-parse-sync.js
 var require_filter_parse_sync = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/filter-parse-sync.js"(exports2) {
+  "node_modules/pngjs/lib/filter-parse-sync.js"(exports2) {
     "use strict";
     var SyncReader = require_sync_reader();
     var Filter = require_filter_parse();
@@ -23105,9 +23105,9 @@ var require_filter_parse_sync = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/parser-sync.js
+// node_modules/pngjs/lib/parser-sync.js
 var require_parser_sync = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/parser-sync.js"(exports2, module2) {
+  "node_modules/pngjs/lib/parser-sync.js"(exports2, module2) {
     "use strict";
     var hasSyncZlib = true;
     var zlib = require("zlib");
@@ -23200,9 +23200,9 @@ var require_parser_sync = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/packer-sync.js
+// node_modules/pngjs/lib/packer-sync.js
 var require_packer_sync = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/packer-sync.js"(exports2, module2) {
+  "node_modules/pngjs/lib/packer-sync.js"(exports2, module2) {
     "use strict";
     var hasSyncZlib = true;
     var zlib = require("zlib");
@@ -23245,9 +23245,9 @@ var require_packer_sync = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/png-sync.js
+// node_modules/pngjs/lib/png-sync.js
 var require_png_sync = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/png-sync.js"(exports2) {
+  "node_modules/pngjs/lib/png-sync.js"(exports2) {
     "use strict";
     var parse = require_parser_sync();
     var pack = require_packer_sync();
@@ -23260,9 +23260,9 @@ var require_png_sync = __commonJS({
   }
 });
 
-// ../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/png.js
+// node_modules/pngjs/lib/png.js
 var require_png = __commonJS({
-  "../voicefinish.yj7PZtOF/src/node_modules/pngjs/lib/png.js"(exports2) {
+  "node_modules/pngjs/lib/png.js"(exports2) {
     "use strict";
     var util = require("util");
     var Stream = require("stream");
@@ -23459,7 +23459,37 @@ var require_stardust = __commonJS({
         blend(im, cx + x, y, color, opacity * clamp(size * 0.093 + 0.5 - Math.sqrt(d)));
       }
     }
-    function stars(im, left, right, persistent, time, alpha) {
+    var tau = 2 * Math.PI;
+    var fraction = (x) => x - Math.floor(x);
+    var orbits = Array.from({ length: 42 }, (_, i) => ({
+      phase: fraction(i * 0.381966 + 0.07),
+      period: 5 + 4 * fraction((i + 1) * 0.754878),
+      radius: 0.34 + 0.12 * fraction((i + 1) * 0.56984),
+      size: 1.04 + 0.68 * fraction((i + 1) * 0.414214)
+    }));
+    function orbitDust(im, left, right, time, mask, alpha) {
+      const width = Math.max(1, right - left - 42), center = left + width / 2;
+      const tilt = Math.sin(4.5 * Math.PI / 180);
+      const depthScale = Math.min(390, Math.max(265, width)) / width;
+      const density = clamp(width / 250);
+      for (const dot of orbits) {
+        const angle = tau * (dot.phase - time / dot.period);
+        const depth = Math.cos(angle), r = dot.radius * width;
+        const z = r * depth * depthScale, perspective = 1 / (1 - z / 1024);
+        const cx = center + r * Math.sin(angle) * perspective, cy = 29.5 + tilt * z * perspective;
+        const size = dot.size * perspective * (0.56 + 0.44 * density);
+        const intensity = alpha * 0.72 * (0.45 + 0.55 * Math.abs(depth));
+        for (let x = Math.floor(cx) - 5; x <= cx + 5; x++) {
+          for (let y = Math.floor(cy) - 5; y <= cy + 5; y++) {
+            const d = Math.hypot(x - cx, y - cy);
+            if (d > 5) continue;
+            const dotAlpha = clamp(size + 0.52 - d), glow = 0.085 * clamp((5 - d) / 3);
+            blend(im, x, y, white, mask(x, y) * intensity * (dotAlpha + (1 - dotAlpha) * glow));
+          }
+        }
+      }
+    }
+    function stars(im, left, right, persistent, time, alpha, orbitTime) {
       const radius = 19, a = left + radius, b = right - radius, span = right - left;
       const mask = (x, y) => clamp(radius + 0.5 - Math.hypot(Math.max(a - x, 0, x - b), y - 29.5));
       const stops = palettes[0].map((rgb, i) => rgb.map((v, j) => v + (palettes[1][i][j] - v) * persistent));
@@ -23470,12 +23500,14 @@ var require_stardust = __commonJS({
         const rgb = stops[i].map((v, c) => Math.round(v + (stops[i + 1][c] - v) * (u - i)));
         for (let y = 10; y < 50; y++) blend(im, x, y, rgb, alpha * mask(x, y));
       }
+      if (persistent > 0) orbitDust(im, left, right, orbitTime, mask, alpha * persistent);
+      if (persistent >= 1) return;
       for (let i = 0; i < Math.ceil(span / 10); i++) {
         const n = i + 1, speed = 16 + n * 37 % 57, radius2 = 0.8 + n * 13 % 11 * 0.13;
         const travel = span + 54, offset = (n * 0.618034 * travel + time * speed) % travel;
         const cx = right + 4 - offset, baseline = 16 + n * 7.37 % 27;
-        const opacity = (i % 5 < 3 ? 1 : persistent) * alpha * (0.44 + 0.4 * (0.5 + 0.5 * Math.cos(time * 2.2 + n)));
-        const length = speed * (0.36 + persistent * 0.1);
+        const opacity = (i % 5 < 3 ? 1 : 0) * alpha * (1 - persistent) * (0.44 + 0.4 * (0.5 + 0.5 * Math.cos(time * 2.2 + n)));
+        const length = speed * 0.36;
         for (let x = Math.max(left, Math.floor(cx - 3)); x <= Math.min(right, cx + length); x++) {
           const dx = x - cx, trail = clamp(dx / length);
           const cy = baseline + 2.8 * Math.sin(1.45 * (time - Math.max(0, dx) / speed) + n);
@@ -23523,7 +23555,7 @@ var require_stardust = __commonJS({
       const stop2 = extra ? end - gap : end;
       if (bright > 1e-3) {
         const edge = extra ? Math.round(stop2 + (end - stop2) * v.persistent / bright) : end;
-        stars(im, start - 19, edge + 19, v.persistent / bright, time, bright);
+        stars(im, start - 19, edge + 19, v.persistent / bright, time, bright, v.orbitTime ?? time * (v.fast ? 1 : 1 / 1.8));
       }
       for (let i = 0; i < v.count; i++) {
         const at = Math.round(start + i * gap);
@@ -23563,10 +23595,17 @@ var require_motion = __commonJS({
     }
     function motion2() {
       let from, to, start, duration;
+      let phase = 0, stamp;
+      function orbitTime(now, fast) {
+        if (stamp !== void 0) phase += (now - stamp) / 1e3 * mix(1 / 1.8, 1, fast);
+        stamp = now;
+        return phase;
+      }
       function frame(now = performance.now()) {
         if (!to) return;
         const t = Math.min(1, Math.max(0, (now - start) / duration));
-        return { ...tween(from, to, smooth(t)), moving: t < 1 };
+        const v = tween(from, to, smooth(t));
+        return { ...v, orbitTime: orbitTime(now, v.fast), moving: t < 1 };
       }
       function set(s, now = performance.now()) {
         const next = target(s);
@@ -23665,15 +23704,19 @@ var require_status_render = __commonJS({
       }
       const name = state ? modelName(state.model) : "Codex";
       const effort = labels[state?.effort] || state?.effort || "--";
-      const nameWidth = Math.min(
-        270,
-        Math.max(
-          154,
-          [...name].reduce((n, c) => n + (font.widths[c] || 10), 0) + 12
-        )
-      );
-      const nx = 20;
-      if (v.fast > 0) {
+      const measure = (str) => Array.from(str, (c) => font.widths[c] || 10).reduce((a, b) => a + b, 0);
+      const nameWidth = measure(name);
+      const cut = Math.min(width >= 270 ? width - 186 : width - 65, 20 + Math.min(270, Math.max(154, nameWidth + 12)));
+      const labelArea = width >= 270 ? cut + 72 : width;
+      const effortWidth = 46, gap = labelArea < 170 ? 7 : 12;
+      const boltSpace = 20 * v.fast;
+      const room = Math.min(nameWidth, labelArea - effortWidth - gap - 20 - 2 * (labelArea < 170 ? 8 : 14));
+      const left = (labelArea - room - gap - effortWidth - boltSpace) / 2;
+      const nx = Math.round(left + boltSpace);
+      const effortX = nx + room + gap + effortWidth / 2;
+      const boltOpacity = Math.max(0, (v.fast - 0.6) / 0.4);
+      const boltX = Math.round((labelArea - room - gap - effortWidth - 20) / 2);
+      if (boltOpacity > 0) {
         const poly = [[6, 3], [12, 3], [9, 9], [14, 9], [5, 21], [7, 13], [2, 13]];
         for (let y = 0; y < 24; y++) for (let x = 0; x < 20; x++) {
           let count = 0;
@@ -23686,20 +23729,16 @@ var require_status_render = __commonJS({
             }
             if (inside) count++;
           }
-          count *= v.fast;
-          const k = 4 * ((18 + y) * width + 2 + x);
+          count *= boltOpacity;
+          const k = 4 * ((18 + y) * width + boltX - 2 + x);
           for (let c = 0; c < 3; c++) image.data[k + c] = Math.round(image.data[k + c] * (1 - count / 16) + white[c] * count / 16);
         }
       }
-      const cut = Math.min(width >= 270 ? width - 186 : width - 65, nx + nameWidth);
-      const room = cut - nx - 7;
-      if (room > 25) {
-        if (room >= nameWidth - 12) text(image, name, nx, white, room + 2);
-        else caption(image, name, nx + room / 2, 30, 1, white, room);
-      }
+      if (room >= nameWidth) text(image, name, nx, white, room);
+      else caption(image, name, nx + room / 2, 30, 1, white, room);
       const color = accent.map((c, i) => Math.round(c + ([146, 79, 247][i] - c) * v.ultra + ([190, 149, 250][i] - c) * v.persistent));
-      if (effort === "\u6301\u7EED" || effort === "\u6781\u9AD8") caption(image, effort, cut + 21, 30, 0, color, 52);
-      else text(image, effort, cut, color, 62);
+      if (effort === "\u6301\u7EED" || effort === "\u6781\u9AD8") caption(image, effort, effortX, 30, 0, color, effortWidth);
+      else text(image, effort, Math.round(effortX - measure(effort) / 2), color, effortWidth);
       const start = cut + 91, end = width - 44;
       if (end > start + 45) {
         capsule(start, end, 19, [82, 84, 86]);
@@ -23797,7 +23836,7 @@ async function update() {
     const motion2 = frame.moving || animated(state);
     const time = now / 1e3;
     if (!frame.moving && now < nextFrame && sig === last && ![...keys.values()].some((k) => k.transition || !k.sig)) return;
-    nextFrame = now + (motion2 ? 80 : 800);
+    nextFrame = now + (frame.persistent > 0 ? 32 : motion2 ? 80 : 800);
     if (last !== sig) {
       logger3.info(
         "Desktop record: " + (state ? state.model + " " + state.effort + " fast=" + state.fast : "unavailable")
@@ -23883,6 +23922,7 @@ plugin2.on("plugin.dead", ({ serialNumber: sn, keys: list }) => {
 plugin2.on("plugin.stop", stop);
 plugin2.on("plugin.unload", stop);
 plugin2.start();
+logger3.info("Codex Power 2.2.5 \u2022 orbit renderer ready");
 update();
 /*! Bundled license information:
 

@@ -14,10 +14,13 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          cd local.codex.power.plugin
-          zip -qr ../local.codex.power.flexplugin manifest.json backend resources ui
-          cd ..
+          set -eu
           node --check local.codex.power.plugin/backend/plugin.cjs
-          echo "6f849f2c62587ad9e3f55bf360c2a6b5772d9731051cf844ee85a9120e584b7a  local.codex.power.plugin/backend/plugin.cjs" | sha256sum -c -
+          unzip -tq GPT-Panel-Mac.zip
+          unzip -p GPT-Panel-Mac.zip local.codex.power.flexplugin > local.codex.power.flexplugin
+          echo "5bfbf7a3113122c27de57357b4904fbd7a3757aad90b7465448ac6d18fe25d02  local.codex.power.flexplugin" | sha256sum -c -
           unzip -tq local.codex.power.flexplugin
-          gh release create v2.2.4 local.codex.power.flexplugin --target "$GITHUB_SHA" --title "v2.2.4 · 粒子方向与 Ultra 滑块" --notes "各档位粒子从右向左移动，拖尾朝右。Ultra 移除独立的 ∞ 圆标，只有持续模式在滑块内显示 ∞。保留原按键和宽度。macOS 用户下载下方 .flexplugin 文件，在 FlexDesigner 中更新。"
+          for f in manifest.json backend/plugin.cjs; do
+            unzip -p local.codex.power.flexplugin "$f" | cmp - "local.codex.power.plugin/$f"
+          done
+          gh release create v2.2.5 local.codex.power.flexplugin --target "$GITHUB_SHA" --title "v2.2.5 · 持续模式环绕粒子与闪电排版" --notes "持续模式下，42 颗粒子沿深紫色轨道绕中心旋转，快速模式下环绕加快。闪电与文字整体居中，滑杆位置保持固定。普通档位和 Ultra 保留原有的向左流动效果。已有按键请在 FlexDesigner 中导入下方的 .flexplugin 文件，无需重新导入页面。详见 [动画和使用说明](https://github.com/1412105346-oss/flexbar-codex-power#readme)。"

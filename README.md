@@ -1,38 +1,47 @@
 # Codex Power · 模型与推理强度
 
-在 Flexbar 上查看最近活跃的 Codex 桌面主聊天的推理档位。插件只显示状态，轻触滑杆或 ∞ 不会更改档位。
+在 Flexbar 上查看最近活跃的 Codex 桌面主聊天使用的模型、推理档位和快速模式。**滑杆只显示状态。请在桌面端切换档位。**
 
-![普通、Ultra 和持续的插件动画示例](animation.gif)
+[获取 v2.2.5](https://github.com/1412105346-oss/flexbar-codex-power/releases/download/v2.2.5/local.codex.power.flexplugin) · [FlexGate 插件页](https://flexgate.enilinx.com/home/plugin/detail/e116eec3938a4cfaa1c5c4ea97419a35) · [七键面板完整包](https://github.com/1412105346-oss/flexbar-codex-power/raw/main/GPT-Panel-Mac.zip)
 
-## 2.2.4 的显示效果
+![持续模式中的粒子绕行、快速模式闪电、普通档位与 Ultra 的切换](animation.gif)
 
-模型、档位和滑杆始终排在同一行。切换极高、Max、Ultra 和持续时滑块平滑移动，快速连续切档会从当前位置接续。
+## 看懂滑杆
 
-- 低、中、高、极高和 Max 在蓝色填充段显示动态粒子，灰色未填充段保留静止刻度，开启快速模式时显示闪电。
-- **Ultra** 使用亮紫色档位文字和蓝紫渐变，白色滑块带蓝边。右侧不再单独显示 ∞ 圆标。
-- **持续** 使用浅紫色档位文字和深紫色星点拖尾，白色滑块内显示 ∞。
+| 档位或图标 | 小屏上的效果 |
+| --- | --- |
+| 持续 | 深紫色轨道中，42 颗粒子沿椭圆环绕中心，近处向左、远处向右。白色滑块内显示紫色 ∞。 |
+| Ultra | 亮紫色文字、蓝紫渐变和向左流动的星点。白色滑块有蓝色描边。 |
+| 低、中、高、极高、Max | 蓝色填充段有向左流动的微光。灰色段保留静止刻度。 |
+| 闪电 | 快速模式已开启。持续模式下，粒子环绕速度也会加快。 |
 
-各档位的粒子从右向左移动，拖尾朝右。动图由插件使用示例数据绘制。两种高档位使用不同的粒子密度，普通档位采用更稀疏的蓝白微光。
+v2.2.5 调整了闪电与模型名的间距。闪电出现或消失时，图标和文字一起居中，滑轨位置固定。预览由插件用示例数据绘制。可用档位取决于桌面端和所选模型。
 
-## 安装与使用
+## 安装或升级
 
-[下载安装包](https://github.com/1412105346-oss/flexbar-codex-power/releases/latest/download/local.codex.power.flexplugin)。在 Mac 上打开 FlexDesigner，从按键库导入下载的 .flexplugin 文件。
+1. 在 Mac 上连接 Flexbar，打开 FlexDesigner。先用「文件 → 另存为」备份现有布局。
+2. 在 FlexGate 获取 Codex Power，或在插件管理中导入下载的 `local.codex.power.flexplugin`。**已有按键可直接更新**，原来的宽度和位置会保留。
+3. 首次使用时，在按键库搜索「推理强度滑杆」，拖入目标页，建议宽度 660 至 740。保存并上传到 Flexbar，保持 FlexDesigner 运行。
+4. 在 ChatGPT 桌面端的 Codex 对话中选择档位。待本机写入设置后，小屏会自动刷新。切换到「持续」即可查看环绕效果。轻触滑块或 ∞ 不会更改设置。
 
-已有按键可原位升级。首次安装请搜索「推理强度滑杆」，拖到目标页面，建议宽度 660 至 740。宽度不足时会缩短模型名或隐藏滑轨。也可以配合 Codex Quota 导入整页。
+## 排查显示问题
 
-插件只读查询本机 Codex 状态库中的模型和推理档位，读取模型缓存来定位刻度，并从对应的本机聊天记录读取最近一次设置事件，获取档位和快速模式。无需 API 密钥，插件不上传聊天内容。它选择最近活跃、未归档的桌面主聊天。切换窗口或修改档位后，发送一条消息，等桌面端写入记录再看。多聊天并行时可能与前台窗口不同。空白时检查桌面端是否已有聊天记录。
+- **只看到静态图标**　编辑器可能只显示占位图。请在设备上查看，确认插件版本为 2.2.5，再退出并重新进入该页。
+- **没有显示或还停在旧档位**　确认桌面端已有本地聊天记录。必要时，在目标对话发送一条消息，等记录更新。多任务并行时，最近活跃的主聊天可能和当前窗口不同。
+- **模型名不完整**　加宽按键。空间不足时会缩短模型名，过窄时隐藏滑轨。
 
-保存配置并上传到 Flexbar，保持 FlexDesigner 运行。编辑器预览可能只显示静态图标。
+插件适用于 macOS 12 及以上、FlexDesigner 2.0.1 及以上。它在本机只读查询 Codex 状态库、模型缓存和聊天记录里的设置事件，无需 API 密钥，不上传聊天内容。
 
-## GPT 控制面板 · 七键完整版
+## 七键面板
 
-[下载 Mac 完整包](https://github.com/1412105346-oss/flexbar-codex-power/raw/main/GPT-Panel-Mac.zip) · [安装和七键教程](GPT-Panel.txt) · [FlexGate 页面](https://flexgate.enilinx.com/home/page/detail/4c00b79eacf64d02b69d0361f56cf3d5)
+![七键面板示例，第三个按键为新版持续模式](device.png)
 
-![GPT 七键面板，数值为示例](device.png)
+[安装和七键教程](GPT-Panel.txt) · [FlexGate 页面](https://flexgate.enilinx.com/home/page/detail/4c00b79eacf64d02b69d0361f56cf3d5)
 
-解压后先在 FlexDesigner 中安装四个 .flexplugin，再通过「文件 → 导入页面」导入 GPT-Panel.flexpage，保存并上传。整套功能需要 macOS 14.2 或更新版本与支持语音的 Codex 桌面界面。原有五键用户请先另存布局。
+新用户解压完整包，在 FlexDesigner 中先安装四个插件，再用「文件 → 导入页面」选择 GPT-Panel.flexpage，保存并上传。整套功能需要 macOS 14.2 或以上，以及支持语音聊天和 Codex 本地任务记录的 ChatGPT 桌面版。仅下载页面时，需要另外安装插件。
 
-- [额度](https://github.com/1412105346-oss/flexbar-codex-quota)与本仓库的模型档位按键用于查看本机状态。
-- [GPT 工作状态 1.2.0](https://github.com/1412105346-oss/flexbar-codex-activity)支持轻点置前并循环切换最多五个对话。自动轮播仅刷新小屏。
-- [GPT 语音助手 1.2.0](https://github.com/1412105346-oss/flexbar-codex-voice)支持连续语音，也负责同页默认麦克风和发送键的跨窗口操作。
-- 已有七键面板时，更新以上两个插件即可。请先在空白文本窗口测试权限和默认快捷键。详见[完整说明](GPT-Panel.txt)。
+- [剩余额度](https://github.com/1412105346-oss/flexbar-codex-quota)显示剩余比例和重置倒计时。
+- [工作状态](https://github.com/1412105346-oss/flexbar-codex-activity)显示任务进度，轻点可切换对话。
+- [语音助手](https://github.com/1412105346-oss/flexbar-codex-voice)支持连续语音，也负责同页默认听写和发送键的跨窗口操作。
+
+打开完整包中的「GPT控制面板.html」可离线体验示例动画。预览不会启用麦克风或发送消息。
